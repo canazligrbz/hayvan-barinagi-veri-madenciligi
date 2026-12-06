@@ -16,8 +16,6 @@ Bu defterde veriyi **sadece inceliyoruz**. Temizleme, birleştirme veya modellem
 md("""
 ## 1. Kütüphaneler ve dosya yolları
 Gerekli kütüphaneleri yüklüyoruz ve klasör yollarını tanımlıyoruz. `pandas` tablo işlemleri için, `Path` ise dosya yollarını güvenli kurmak için kullanılır.
-
-Konu: Data Understanding (Veriyi Tanıma).
 """)
 code("""
 import sys
@@ -42,8 +40,6 @@ md("""
 ## 2. Dosyaları okuma
 İki CSV dosyasını okuyoruz. Hangi dosyanın giriş (Intakes), hangisinin çıkış (Outcomes) olduğunu dosya adına değil **sütunlarına** bakarak belirliyoruz.
 `Intake Type` sütunu olan dosya giriş, `Outcome Type` sütunu olan dosya çıkış tablosudur.
-
-Konu: Data Collection / Data Understanding.
 """)
 code("""
 tablolar = {}
@@ -63,8 +59,6 @@ outcomes = tablolar["Outcomes"]
 md("""
 ## 3. Boyut, sütun adları ve veri tipleri
 Satır/sütun sayısını ve her sütunun pandas veri tipini (dtype) yazdırıyoruz. Tarih ya da yaş gibi sütunların metin olarak okunup okunmadığını görmek için.
-
-Konu: Attribute Types (Öznitelik Türleri) – ayrıntılı sınıflandırma Aşama 3'te yapılacak.
 """)
 code("""
 for ad, df in tablolar.items():
@@ -76,8 +70,6 @@ for ad, df in tablolar.items():
 md("""
 ## 4. İlk 5 satır
 Her tablodan ilk 5 kaydı gösteriyoruz. Değerlerin biçimini (tarih, yaş, cins, renk) gözle görmek için.
-
-Konu: Data Matrix (Veri Matrisi): satırlar nesne, sütunlar öznitelik.
 """)
 code("""
 print("INTAKES")
@@ -91,8 +83,6 @@ md("""
 Her sütundaki boş (NaN) değerleri sayıyoruz. Hangi sütunlarda eksik veri problemi olduğunu görmek için.
 
 **Dikkat:** `pandas.read_csv` boş hücrelerin yanında `NULL`, `NA`, `N/A` gibi bazı **metinleri de** otomatik olarak NaN sayar.
-
-Konu: Missing Values (Eksik Değerler).
 """)
 code("""
 eksik_listesi = []
@@ -115,8 +105,6 @@ md("""
 ## 6. Gizli eksik değerler
 Dosyaları bu kez otomatik NaN dönüşümü **olmadan** (`keep_default_na=False`) okuyup eksikliği ifade eden metinleri sayıyoruz. Gerçek boş hücre ile `"NULL"` ya da `"Unknown"` yazılmış hücreyi ayırmak için.
 `Unknown` pandas tarafından NaN sayılmaz; anlamına Aşama 6'da karar vereceğiz.
-
-Konu: Data Auditing (Veri Denetimi).
 """)
 code("""
 aranan = ["", "NULL", "NA", "N/A", "NaN", "nan", "None", "null", "Unknown"]
@@ -142,8 +130,6 @@ Bütün sütunları aynı olan satırları sayıyoruz.
 `fazla_kopya`: ilk örnek dışındaki tekrarlar. `gruptaki_tum_satirlar`: ilk örnek dahil tekrar grubundaki tüm satırlar. Aynı kaydın iki kez girilmiş olması istatistikleri ve modeli yanlı hale getirebilir. Şimdilik **silmiyoruz**.
 
 Ayrıca aynı `Animal ID` + `DateTime` çiftinin tekrarını da sayıyoruz; bunlar birebir aynı olmasa da şüpheli kayıtlardır.
-
-Konu: Duplicate Records (Tekrarlanan Kayıtlar).
 """)
 code("""
 for ad, df in tablolar.items():
@@ -162,8 +148,6 @@ Tarih metinlerini yalnızca **kontrol amacıyla** `datetime` türüne çevirip e
 Çıkış dosyasının bazı satırlarının sonunda `-05:00` saat dilimi eki var. Bütün satırları aynı biçimde okumak için metnin ilk 19 karakterini kullanıyoruz.
 
 `errors="coerce"`: çevrilemeyen değer hata vermek yerine boş (NaT) olur; bunları ayrıca sayıyoruz.
-
-Konu: Data Understanding / Inconsistent Data.
 """)
 code("""
 giris_tarihi = pd.to_datetime(intakes["DateTime"], format="%m/%d/%Y %I:%M:%S %p", errors="coerce")
@@ -181,8 +165,6 @@ md("""
 ## 9. Tarih sütunlarında saat bilgisi var mı?
 Saati tam `00:00:00` olan kayıtların oranına ve saat dilimi eklerine bakıyoruz. Aşama 1'de her girişi, giriş tarihinden **sonraki** ilk çıkışla eşleştireceğiz.
 Bir tabloda saat var, diğerinde yoksa aynı gün giriş–çıkış yapan hayvanlarda çıkış, girişten önceymiş gibi görünür.
-
-Konu: Inconsistent Data / Schema Integration.
 """)
 code("""
 for ad, seri in [("Intakes", giris_tarihi), ("Outcomes", cikis_tarihi)]:
@@ -197,8 +179,6 @@ print(outcomes["DateTime"].str[19:].value_counts(dropna=False).to_string())
 md("""
 ## 9b. Saat dilimi eki ve imkânsız doğum tarihleri
 (1) Saat dilimi eki olan satırlarla saati 00:00 olan satırları çapraz tabloda karşılaştırıyoruz. (2) Doğum tarihi çıkış tarihinden sonra olan kayıtları sayıyoruz. İlki çıkış kayıtlarının iki farklı biçimde tutulup tutulmadığını, ikincisi hatalı veri girişini gösterir. `Date of Birth` modele **girmeyecek**; burada yalnızca veri kalitesi için bakıyoruz.
-
-Konu: Data Auditing / Incorrect Data.
 """)
 code("""
 ek = outcomes["DateTime"].str[19:].replace("", "(ek yok)").rename("saat_dilimi_eki")
@@ -212,8 +192,6 @@ print("Doğum tarihi veri döneminden (2025-05-05) sonra:", (dogum_tarihi > "202
 md("""
 ## 10. İki tarih sütunu aynı bilgiyi mi taşıyor?
 `MonthYear` sütununun `DateTime` sütunundan üretilip üretilemeyeceğini kontrol ediyoruz. Üretilebiliyorsa `MonthYear` fazlalık (redundant) bir özelliktir.
-
-Konu: Redundant Features (Fazlalık Özellikler).
 """)
 code("""
 uretilen_giris = giris_tarihi.dt.strftime("%B %Y")   # ör. October 2013
@@ -225,8 +203,6 @@ print("Outcomes: MonthYear uyuşmayan satır =", (uretilen_cikis != outcomes["Mo
 md("""
 ## 11. Hedef sütununun ham değerleri
 `Outcome Type` değerlerini sayıyoruz. **Henüz gruplamıyoruz.** Aşama 1'de 5 sınıfa gruplarken hiçbir ham değeri gözden kaçırmamak için.
-
-Konu: Class Distribution / Imbalanced Data.
 """)
 code("""
 hedef = outcomes["Outcome Type"].value_counts(dropna=False)
@@ -238,8 +214,6 @@ md("""
 İki tablonun sütunlarını yan yana koyuyoruz: hangileri ortak, hangileri tek tabloda, modelde nasıl kullanılacak. Aşama 1'deki birleştirmenin planı ve veri sızıntısını (data leakage) önlemenin kontrol listesidir.
 
 Aynı adlı sütun, iki tabloda aynı anlama gelmek zorunda değildir: `DateTime` birinde giriş, diğerinde çıkış zamanıdır.
-
-Konu: Data Integration – Schema Integration ve Entity Identification.
 """)
 code("""
 # (ortak_ad, intake sütunu, outcome sütunu, ilişki, model kullanımı)

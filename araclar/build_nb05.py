@@ -60,7 +60,6 @@ md("""
 ---
 # A. Temel Grafikler
 ## A1. Hedef sınıf dağılımı (Bar Chart)
-Konu: Bar Chart / Imbalanced Data.
 """)
 code("""g.sinif_dagilimi(train["target"], "Hedef sınıf dağılımı (eğitim)", F("01_target_distribution"))""")
 yorum("A1")
@@ -68,8 +67,6 @@ yorum("A1")
 md("""
 ## A2. Yaş histogramı
 Solda ham gün değeri, sağda `log10(1 + gün)`. Logaritmada negatif değer tanımsız olacağı için 6 negatif yaş yalnızca log panelinde çıkarılır.
-
-Konu: Histogram / Skewness.
 """)
 code("""
 yas = train["age_days"]
@@ -82,7 +79,6 @@ yorum("A2")
 
 md("""
 ## A3. Yaş kutu grafiği (Boxplot)
-Konu: Boxplot / Five-Number Summary / Outliers.
 """)
 code("""g.kutu_grafikleri(paneller, "Giriş yaşı – boxplot (eğitim)", F("03_age_boxplot"))""")
 yorum("A3")
@@ -90,15 +86,12 @@ yorum("A3")
 md("""
 ## A4. Yaş quantile plot
 Değerler küçükten büyüğe sıralanıp `f = (i − 0,5) / n` karşısında çizilir.
-
-Konu: Quantile Plot.
 """)
 code("""g.quantile_grafikleri(paneller, "Giriş yaşı – quantile plot (eğitim)", F("04_age_quantile_plot"))""")
 yorum("A4")
 
 md("""
 ## A5. Yaş Q-Q plot (normal dağılıma karşı)
-Konu: Q-Q Plot / Normal Distribution.
 """)
 code("""g.qq_grafikleri(paneller, "Giriş yaşı – normal dağılıma karşı Q-Q plot (eğitim)", F("05_age_qq_plot"))""")
 yorum("A5")
@@ -106,15 +99,12 @@ yorum("A5")
 md("""
 ## A6. Scatter plot
 Yaşa karşı giriş saati ve ziyaret numarası. 138 bin nokta üst üste bineceği için sınıf oranlarını koruyan örneklem kullanıyoruz.
-
-Konu: Scatter Plot.
 """)
 code("""g.sacilim(train, [("age_days", "intake_hour"), ("age_days", "visit_number")], "target", "Saçılım grafikleri", F("06_scatter"))""")
 yorum("A6")
 
 md("""
 ## A7. Scatter plot matrix
-Konu: Scatter Plot Matrix.
 """)
 code("""g.sacilim_matrisi(train, SAYISAL, "target", "Sayısal özellikler – scatter plot matrix", F("07_scatter_matrix"))""")
 yorum("A7")
@@ -123,8 +113,6 @@ md("""
 ## A8. Isı haritaları: kategorik ilişki ve sayısal korelasyon
 6 kategorik girdi ve hedef için düzeltilmiş Cramér's V; sayısallar için Pearson ve Spearman.
 `found_location` Aşama 3'teki seyreklik tuzağı nedeniyle matrise alınmadı.
-
-Konu: Heatmap / Correlation Matrix / Redundancy.
 """)
 code("""
 V = cramers_v_matrisi(train, ["intake_type", "intake_condition", "animal_type", "sex_upon_intake", "breed", "color", "target"])
@@ -143,8 +131,6 @@ Gerçek boş hücre, `NULL`, `Unknown` ve yaş sütunlarında `0 years` oranlar�
 
 - `0 years` bir **gizli eksik adayıdır**; eksik olduğu kanıtlanmış değildir.
 - İsimdeki `Nan` gerçek bir ad olabileceğinden sayılmıyor. Daha uzun metin içinde geçen "unknown" da sayılmıyor.
-
-Konu: Missing Values Visualization.
 """)
 code("""
 TURLER = ["gerçek boş", "NULL", "Unknown", "0 years"]
@@ -201,8 +187,6 @@ yorum("A10")
 md("""
 ## A11. Giriş tipine ve hayvan türüne göre sonuç (yığılmış bar chart)
 Her satır %100; kategori yanında `n` yazıyor. Küçük `n` satırları dikkatli yorumlanmalı.
-
-Konu: Stacked Bar Chart / Özellik–hedef ilişkisi.
 """)
 code("""g.yigilmis_sonuc(train, "intake_type", "target", "Giriş tipine göre sonuç dağılımı (eğitim)", F("12_outcome_by_intake_type"))""")
 yorum("A11a")
@@ -215,8 +199,6 @@ md("""
 ## B1. Parallel Coordinates
 Her dikey eksen bir sayısal özellik, her çizgi bir ziyaret, renk sonuç sınıfı.
 Solda her sınıftan **eşit sayıda** örnek (nadir sınıf görünsün diye); sağda sınıf ortalamaları. Birden çok sayısal boyutu aynı anda gösterir.
-
-Konu: Geometric Projection Visualization – Parallel Coordinates.
 """)
 code("""g.paralel_koordinat(train, SAYISAL, "target", "Parallel coordinates – sayısal özellikler (eğitim)", F("14_parallel_coordinates"))
 print(train.groupby("target")[SAYISAL].mean().reindex(SINIFLAR).round(3).to_string())""")
@@ -226,8 +208,6 @@ md("""
 ## B2. Tree-map: animal_type → intake_type → outcome
 Alan ziyaret sayısıyla orantılı. Dış siyah çerçeve hayvan türü, beyaz çerçeve giriş tipi, renkli dilimler sonuç.
 Yöntem: *slice-and-dice* (dikdörtgeni uzun kenarı boyunca orantılı bölme). Veri doğal bir hiyerarşi oluşturuyor.
-
-Konu: Hierarchical Visualization – Tree-Map.
 """)
 code("""g.treemap(train, "animal_type", "intake_type", "target", "Tree-map: hayvan türü → giriş tipi → sonuç (eğitim)", F("15_treemap"))
 agac = train.groupby(["animal_type", "intake_type", "target"]).size().rename("ziyaret").reset_index()
@@ -238,8 +218,6 @@ md("""
 ## B3. Tag Cloud – cins ve renk
 Yazı büyüklüğü sıklıkla ilişkili; en sık 80 değer. Konum ve renk **anlam taşımaz**.
 Her cins/renk metni bölünmeden tek etiket olarak kullanılır. Çok kategorili iki sütunda baskın değerleri hızlıca gösterir. Kesin karşılaştırma için Aşama 3'teki sıklık tabloları kullanılmalıdır.
-
-Konu: Tag Cloud.
 """)
 code("""g.kelime_bulutlari([(train["breed"].value_counts(), "Cins (breed)"), (train["color"].value_counts(), "Renk (color)")],
                    "Tag cloud (eğitim, en sık 80 değer)", F("16_tag_cloud"))""")
@@ -251,8 +229,6 @@ Her pencere bir özellik, her piksel bir ziyaret. Ziyaretler **yaşa göre** kü
 
 - Yaş renk ölçeği logaritmik (negatif ve 0 değerleri yalnızca renkte 1 olarak gösterilir).
 - Ziyaret numarasında 4 ve üzeri aynı renk. 138 bin kaydın tamamını, hiçbirini örneklemeden gösterebilir; yaşla birlikte değişen desenler aranır.
-
-Konu: Pixel-Oriented Visualization.
 """)
 code("""
 cinsiyet_renk = {"Intact Male": "#56B4E9", "Intact Female": "#F0E442", "Neutered Male": "#0072B2", "Spayed Female": "#E69F00", "Unknown": "#000000"}
@@ -276,8 +252,6 @@ Her sonuç sınıfının **ortalama profili** için bir yüz. Her yüz parçası
 Her özellik 5 sınıf arasında min–max ile 0–1'e çekilir: en düşük sınıfta en küçük, en yükseğinde en büyük parça. Bu **küçük farkları da büyük gösterir**; bu yüzden gerçek değerler tabloda veriliyor.
 
 Saat, ay ve gün döngüsel olduğu için yüzlere konmadı. Az sayıda nesneyi (5 sınıf) birçok özellikle birlikte karşılaştırmak için uygundur.
-
-Konu: Icon-Based Visualization – Chernoff Faces.
 """)
 code("""
 profil = pd.DataFrame({

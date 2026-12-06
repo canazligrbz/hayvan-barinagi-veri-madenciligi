@@ -62,8 +62,6 @@ Aşama 1'in çıktısını okuyup yalnızca onaylanan 6 girdiyi tanımlıyoruz. 
 **Dışarıda kalanlar:** `name` (çok boş; ayrıca olası sızıntı), `age_upon_intake` (metin), `found_location` ve ham tarih (özellik üretmek gerekir), `animal_id` (yalnızca gruplama), bütün çıkış sütunları (**yasak**).
 
 `Unknown` ayrı bir kategori olarak kalıyor.
-
-Konu: Attribute Subset Selection / Data Leakage.
 """)
 code("""
 GIRDILER = ["intake_type", "intake_condition", "animal_type", "sex_upon_intake", "breed", "color"]
@@ -80,8 +78,6 @@ print(veri[GIRDILER + [HEDEF]].isna().sum().to_string())
 md("""
 ## 3. Zorunlu adım 1: Hedefi boş satırları çıkarma
 `target` değeri boş ziyaretleri çıkarıyoruz. Denetimli öğrenmede doğru cevabı olmayan kayıtla ne eğitim ne de değerlendirme yapılabilir.
-
-Konu: Missing Values – kayıt silme.
 """)
 code("""
 boyut_yaz("Önce ", veri, GIRDILER + [HEDEF])
@@ -99,8 +95,6 @@ md("""
 
 Ayrım, boş girdili satırlar atılmadan **önce** yapılıyor ve dosyaya kaydediliyor.
 Dosya zaten varsa **yeniden üretilmiyor, okunuyor**.
-
-Konu: Eğitim ve değerlendirme düzeni / Data Leakage önleme.
 """)
 code("""
 AYRIM_DOSYASI = PROCESSED / "train_test_split.csv"
@@ -150,8 +144,6 @@ md("""
 6 girdiden birinde NaN olan satırları atıyoruz. Baseline'da doldurma (imputation) yapmıyoruz.
 
 Atılan satırın eğitimde mi testte mi olduğunu yazdırıyoruz: testten satır atılırsa Deney II'de de **aynı test kayıtları** kullanılmalı.
-
-Konu: Eksik değer içeren kayıtların kaldırılması.
 """)
 code("""
 boyut_yaz("Önce ", etiketli, GIRDILER + [HEDEF])
@@ -180,8 +172,6 @@ Her kategoriyi 0/1 sütununa çeviriyoruz. Gruplama yok.
 - `handle_unknown="ignore"`: testte, eğitimde hiç görülmemiş bir cins veya renk çıkarsa o sütunun bütün 0/1 değerleri 0 olur ve kod hata vermez.
 - `sparse_output=True`: matrisin neredeyse tamamı 0 olduğundan yalnızca 0 olmayan hücreler saklanır.
 - Encoder `Pipeline` içinde: kategori listesi **yalnızca eğitim verisinden** öğrenilir.
-
-Konu: Encoding / Data Transformation.
 """)
 code("""
 on_isleme = ColumnTransformer(
@@ -220,8 +210,6 @@ print("Katsayı matrisi    :", lr.coef_.shape, "(sınıf x sütun)")
 md("""
 ## 9. Oluşan sütun sayısı ve eğitimde görülmemiş kategoriler
 Her girdinin kaç sütun ürettiğini, matrisin seyrekliğini ve testte eğitimde olmayan kategori içeren satırları sayıyoruz. Deney II'de concept hierarchy ve özellik seçiminin etkisini bu sayılarla karşılaştıracağız.
-
-Konu: High-Dimensional Data.
 """)
 code("""
 encoder = model.named_steps["on_isleme"].named_transformers_["onehot"]

@@ -18,8 +18,6 @@ Bu aşamada türetilen sayısal özellikler **yalnızca istatistik içindir**; m
 md("""
 ## 1. Kütüphaneler ve eğitim verisi
 Birleşik veriyi okuyup kayıtlı ayrımdaki **train** satırlarını alıyoruz. İki deneyle aynı ayrımı kullanmak için.
-
-Konu: Data Understanding.
 """)
 code("""
 import sys, re
@@ -58,8 +56,6 @@ Her sütunun ölçme düzeyini ve modeldeki rolünü yazıyoruz. Türü veriden 
 | Ordinal | Sıralı, aralıkları eşit olmayabilir |
 | Interval | Farklar anlamlı, gerçek sıfır yok |
 | Ratio | Gerçek sıfır var, oranlar anlamlı |
-
-Konu: Attribute Types.
 """)
 code("""
 turler = [
@@ -106,8 +102,6 @@ md("""
 `age_upon_intake` metnini (`"2 years"`) güne çeviriyoruz: gün=1, hafta=7, ay=30, yıl=365 (yaklaşık katsayılar).
 
 Desen: isteğe bağlı eksi işareti + tam sayı + birim. Desene uymayan değer **NaN** olur ve sayılır. Negatif değerler burada **düzeltilmez**.
-
-Konu: Data Transformation / Data Auditing.
 """)
 code("""
 KATSAYI = {"day": 1, "week": 7, "month": 30, "year": 365}
@@ -142,8 +136,6 @@ md("""
 md("""
 ## 4. Yaşta yuvarlama yığılmaları (Heaping)
 Yaşın hangi birimle yazıldığını ve hangi değerlerde yığıldığını sayıyoruz. Yaşlar çoğunlukla tahmini ve yuvarlanmış girilir. Bu, sayısal değeri **gürültülü ve kaba** yapar ve ayrıklaştırma kararlarını etkiler.
-
-Konu: Noisy Data.
 """)
 code("""
 birim = train.yas_birim.value_counts()
@@ -182,8 +174,6 @@ Giriş saati, ay, haftanın günü ve ziyaret sayılarını üretiyoruz.
 İki ziyaret sayısı var:
 - `visit_number`: bu giriş dahil, hayvanın **o ana kadarki** giriş sayısı. Ham giriş tablosundaki farklı giriş zamanlarından hesaplanır. Giriş anında bilinir. (Ekim 2013 öncesi ziyaretler görünmez.)
 - `total_visits`: eğitimde hayvanın **toplam** eşleşmiş ziyaret sayısı. Gelecekteki ziyaretleri de saydığı için **model girdisi olamaz**; yalnızca betimleme.
-
-Konu: Feature Generation / Data Leakage.
 """)
 code("""
 ham = pd.read_csv(RAW / "intakes.csv", usecols=["Animal ID", "DateTime"])
@@ -212,8 +202,6 @@ Her sayısal özellik için istatistikleri hesaplıyoruz.
 - **Varyans / standart sapma:** örneklem formülü (n−1).
 - `age_days_gecerli`: negatif yaşlar hariç (yalnızca karşılaştırma; veri değişmiyor).
 - Saat, ay ve gün **döngüsel** olduğu için aritmetik ortalamaları dikkatli yorumlanmalı.
-
-Konu: Statistical Analysis – Central Tendency and Dispersion.
 """)
 code("""
 agirlik = 1 / train["total_visits"]
@@ -248,8 +236,6 @@ md("""
 Min, Q1, medyan, Q3, max tablosu ve `Q1 − 1,5·IQR` / `Q3 + 1,5·IQR` sınırları dışındaki kayıt sayısı. Karşılaştırma için |z| > 3 sayımı da veriliyor. **Hiçbir kaydı silmiyoruz.**
 
 IQR'a göre "aykırı" olmak **hatalı** olmak demek değildir.
-
-Konu: Five-Number Summary / Outlier Detection.
 """)
 code("""
 satirlar = []
@@ -278,8 +264,6 @@ md("""
 Çarpıklık, fazla basıklık (excess kurtosis; normalde 0) ve D'Agostino–Pearson normallik testi.
 
 **Dikkat:** Örneklem çok büyük olduğunda test, küçük sapmalarda bile normalliği reddeder. Bu yüzden p-değerinden çok çarpıklık, basıklık ve Aşama 4'teki Q-Q grafiği yorumlanmalı. Aynı hayvanın birden fazla ziyareti olduğu için gözlemler tam bağımsız da değildir.
-
-Konu: Normal Distribution / Skewness.
 """)
 code("""
 satirlar = []
@@ -304,8 +288,6 @@ md("""
 Kovaryans, Pearson (doğrusal ilişki) ve Spearman (sıraya dayalı tekdüze ilişki; çarpıklığa daha dayanıklı) matrisleri.
 
 Kovaryansın büyüklüğü **ölçeğe bağlıdır** (yaş gün cinsinden olduğu için büyük sayılar çıkar); ilişkinin gücü için korelasyona bakılır. `total_visits` gelecek bilgisi içerdiğinden matrise alınmadı.
-
-Konu: Covariance / Correlation Analysis.
 """)
 code("""
 kov = train[SAYISAL].cov(); pear = train[SAYISAL].corr("pearson"); spear = train[SAYISAL].corr("spearman")
@@ -342,8 +324,6 @@ md("""
 Büyük örneklemde p neredeyse her zaman çok küçüktür; asıl karşılaştırma V ile yapılır. Tekrar gelen hayvanlar bağımsızlık varsayımını da tam sağlamaz.
 
 Saat, ay, gün ve ziyaret numarası burada kategori olarak ele alınıyor.
-
-Konu: Chi-Square Test / Cramér's V.
 """)
 code("""
 def kikare(x, y):
@@ -421,8 +401,6 @@ md("""
 Benzersiz değer sayısı, en sık 20 değerin verideki payı, tek kez geçen değer sayısı ve bu değerlerin kapsadığı kayıt oranı.
 
 Ayrıca yazımdan hangi üst gruplamaların çıkarılabileceğini görmek için `Mix` ve `/` içeren değerleri sayıyoruz.
-
-Konu: High-Dimensional Data / Concept Hierarchy.
 """)
 code("""
 satirlar = []
@@ -454,8 +432,6 @@ md("""
 ## 14. Girdiler arası ilişki (fazlalık analizi)
 Kategorik girdi çiftleri arasında düzeltilmiş Cramér's V. İki girdi neredeyse aynı bilgiyi taşıyorsa biri **fazlalık (redundant)** olabilir.
 Ayrıca her cinsin tek bir hayvan türüne ait olup olmadığını sayıyoruz: öyleyse `animal_type`, `breed`'den çıkarılabilir.
-
-Konu: Redundant Features.
 """)
 code("""
 girdiler = ["intake_type", "intake_condition", "animal_type", "sex_upon_intake", "breed", "color"]
@@ -545,8 +521,6 @@ md("""
 Toplam ziyaret sayısı gelecek bilgisi içerdiği için bu ağırlık **yalnızca betimlemede** kullanılır, modelde kullanılmaz.
 
 `age_days` ham dönüşüm değeridir (6 negatif dahil).
-
-Konu: Mean, Weighted Mean, Trimmed Mean, Dispersion, Five-Number Summary, Skewness.
 """)
 code("""
 SUTUNLAR = ["mean", "weighted_mean", "trimmed_mean_10%", "median", "mode", "variance", "std", "mean_abs_dev",

@@ -16,8 +16,6 @@ Giriş (Intakes) ve çıkış (Outcomes) tablolarını birleştirip **her satır
 md("""
 ## 1. Verileri okuma
 İki ham dosyayı okuyoruz ve her satıra bir sıra numarası veriyoruz. Sıra numarası sayesinde hangi giriş satırının hangi çıkış satırıyla eşleştiğini izleyebilir ve bir çıkışın iki kez kullanılmadığını kontrol edebiliriz.
-
-Konu: Data Integration.
 """)
 code("""
 import sys
@@ -51,8 +49,6 @@ boyut_yaz("Outcomes", outcomes)
 md("""
 ## 2. Birebir tekrarlı satırlar
 Tekrarları **silmeden önce** sayıyoruz (sıra numarası hariç bütün sütunlar aynı). Tekrarların eşleştirmeyi nasıl etkilediğini sonradan raporlayacağız.
-
-Konu: Duplicate Records.
 """)
 code("""
 intakes["giris_birebir_tekrar"] = intakes.drop(columns="intake_row_id").duplicated(keep=False)
@@ -67,8 +63,6 @@ for ad, df, bayrak, rid in [("Intakes", intakes, "giris_birebir_tekrar", "intake
 md("""
 ## 3. Sütun adlarını ortak biçime getirme
 Sütun adlarını küçük harfli, alt çizgili hale getiriyoruz. Çıkış tablosundan gelen sütunlara `outcome_` ön eki veriyoruz. İki tabloda aynı adlı sütunlar (`DateTime`, `Breed`...) karışmasın. `outcome_` ile başlayan sütunlar çıkış bilgisidir ve **modele girdi olamaz**.
-
-Konu: Schema Integration (Şema Bütünleştirme).
 """)
 code("""
 giris = intakes.rename(columns={
@@ -92,8 +86,6 @@ md("""
 Metin halindeki tarihleri gerçek tarih türüne çeviriyoruz. Çıkış tarihinde ilk 19 karakteri alıyoruz (sondaki `-05:00` eki atılıyor, yazan yerel saat korunuyor). Tarihleri sıralamak ve karşılaştırmak için. Çevrilemeyen değer olursa kod hata verir; sessizce boşa dönmez.
 
 Ayrıca `..._gun` (saatsiz tarih) ve `cikis_saat_yok` (saat 00:00:00) sütunlarını oluşturuyoruz.
-
-Konu: Data Transformation / Schema Integration.
 """)
 code("""
 giris["intake_datetime"] = pd.to_datetime(giris["intake_datetime"], format="%m/%d/%Y %I:%M:%S %p")
@@ -128,8 +120,6 @@ Her hayvanın girişleri ve çıkışları kronolojik sıralanır. Bir çıkış
 3. `ayni_gunde_birden_fazla_aday`: seçilen günde birden fazla aday var ve en az biri saatsiz.
 4. `ayni_anda_iki_giris`: aynı hayvanın aynı tarih-saatte birden fazla giriş satırı var.
 5. `giris_cikis_ayni_an`: saatli çıkış, girişle tamamen aynı zamanda.
-
-Konu: Entity Identification (Nesne Tanımlama).
 """)
 code("""
 def eslestir(giris, cikis):
@@ -271,8 +261,6 @@ kaydet(nedenler.rename_axis("neden").rename("adet").reset_index(), "stage1_ambig
 md("""
 ## 9. Eşleşmeyen girişler
 Çıkışı bulunamayan girişleri nedenlerine göre ayırıyoruz. Bunların bir kısmı veri döneminin sonunda hâlâ barınakta olabilir, bir kısmında çıkış kaydı eksik olabilir. Veri bize hangisi olduğunu **kesin söylemez**; yalnızca gözlenen durumu raporluyoruz.
-
-Konu: Data Auditing / Missing Records.
 """)
 code("""
 eslesmeyen_giris = giris[~giris["intake_row_id"].isin(eslesme["intake_row_id"])].copy()
@@ -304,8 +292,6 @@ kaydet(eslesmeyen_giris.drop(columns=["giris_gun"]), "stage1_unmatched_intakes.c
 md("""
 ## 10. Eşleşmeyen çıkışlar ve girişinden önce görünen çıkışlar
 Hiçbir girişle eşleşmeyen çıkışları ayırıyoruz. "Girişinden önce görünen çıkış": hayvanın **ilk giriş kaydından önce** tarihli çıkış (saatsiz çıkışta yalnızca gün karşılaştırılır). Örneğin hayvan veri döneminden (Ekim 2013) önce girmiş olabilir ya da giriş kaydı eksik olabilir. Hangisi olduğu veriden kesin anlaşılamaz.
-
-Konu: Inconsistent Data.
 """)
 code("""
 eslesmeyen_cikis = cikis[~cikis["outcome_row_id"].isin(eslesme["outcome_row_id"])].copy()
@@ -363,8 +349,6 @@ kaydet(g00.drop(columns=["giris_gun"]), "stage1_intake_midnight.csv")
 md("""
 ## 12. Birebir tekrarların eşleştirmeye etkisi
 Tekrar grubundaki satırların kaçının eşleştiğini ve veri tablosunda **birbirinin aynısı olan ziyaret** oluşup oluşmadığını sayıyoruz. Hâlâ silmiyoruz.
-
-Konu: Duplicate Records.
 """)
 code("""
 print("Tekrar grubundaki giriş satırı:", giris["giris_birebir_tekrar"].sum(),
@@ -395,8 +379,6 @@ kaydet(dagilim, "stage1_visit_count_distribution.csv")
 md("""
 ## 14. Giriş–çıkış tutarlılık kontrolü
 Aynı ziyarette `animal_type`, `breed`, `color` ve `name` girişte ve çıkışta aynı mı diye bakıyoruz. Metinleri **olduğu gibi** karşılaştırıyoruz (iki tarafı da boş olan isim aynı sayılır). Düzeltme yapmıyoruz.
-
-Konu: Data Value Conflict Detection (Veri Değeri Çelişkileri).
 """)
 code("""
 sonuclar = []
@@ -454,8 +436,6 @@ md("""
 Ham `outcome_type` değerlerini 5 sınıfa eşliyoruz. Boş hedefler **boş kalıyor**. Eşlemede olmayan yeni bir değer çıkarsa kod hata verir.
 
 `Rto-Adopt → Return to Owner` bizim kararımızdır; resmi tanımı doğrulanmamıştır.
-
-Konu: Concept Hierarchy / Data Transformation.
 """)
 code("""
 SINIF_ESLEME = {
@@ -540,8 +520,6 @@ Ham dosyaları her hücre yazıldığı gibi okuyup eksikliği ifade eden metinl
 - `tam_eslesme`: hücrenin tamamı bu değer.
 - `icinde_geciyor`: değer daha uzun bir metnin içinde "unknown" geçiriyor (ör. karma cins yazımı); bunlar otomatik olarak eksik **sayılmamalı**, incelenmeli.
 - `gercek_bos`: hücre gerçekten boş (gizli değil, karşılaştırma için).
-
-Konu: Missing Values / Data Auditing.
 """)
 code("""
 IZLENEN = ["null", "na", "n/a", "nan", "none", "unknown", "unk", "?", "-", "not available", "missing value"]

@@ -118,8 +118,6 @@ md("""
 | Ortalama mutlak sapma | `(x − μ) / s`, `s = mean(|x − μ|)` | ortalama, s |
 
 Her yöntem **aynı 9 sürekli sayısal sütunun hepsine** uygulanır; ikili ve one-hot sütunlar değişmez. Ayrıca bilgi için **ölçeklemesiz** satır da var. L2 cezası katsayıların büyüklüğüne bakar. Bir özellik küçük ölçekteyse aynı etki için büyük katsayı gerekir ve daha çok cezalanır. Ölçek ayrıca optimizasyonun hızını etkiler.
-
-Konu: Normalization.
 """)
 code("""
 h = Hazirlayici(**AYAR).fit(X); Xh = h.transform(X)
@@ -179,8 +177,6 @@ md("""
 | ChiMerge | sınıf dağılımı en benzer komşu aralıklar birleştirilir | **Evet** |
 
 Hepsinde en fazla **k = 10** aralık; yığılmış yaşlarda aynı sınırlar tekilleşeceği için gerçek sayı daha az olabilir. Aralıklar one-hot yapılır ve **sürekli yaşın yerine** geçer. Hedefi kullanan yöntemler sınırları **yalnızca eğitim katından** öğrenir.
-
-Konu: Discretization (Equal-Width, Equal-Frequency, Decision Tree-Based, ChiMerge).
 """)
 code("""
 yas = Xh["age_days"].to_numpy(float)
@@ -268,8 +264,6 @@ Düzleştirme yalnızca **yöntemi göstermek** için uygulanır; modele girmez.
 1. Değerler sıralanır.
 2. **Eşit derinlikte** (equal-depth) binlere ayrılır.
 3. Her değer: **bin ortalaması**, **bin medyanı** veya **en yakın bin sınırı** (eşitlikte alt sınır) ile değiştirilir.
-
-Konu: Smoothing by Bin Means / Bin Medians / Bin Boundaries.
 """)
 md("""
 ### 3a. Elle takip edilebilir örnek: 15 gerçek yaş, 3 bin (her binde 5 değer)
@@ -322,8 +316,6 @@ md("""
 Sıra: hazırlık → encoding/ölçekleme (dengesiz eğitim katından öğrenilir) → örnekleme → model.
 
 Bunlar veri düzeyinde ön işlemedir. `class_weight="balanced"` model parametresini değiştirdiği için burada **yok** (6C'de ayrı ek deney).
-
-Konu: Imbalanced Data / Sampling (with and without replacement).
 """)
 code("""
 def dpipe(ornekleyici=None):

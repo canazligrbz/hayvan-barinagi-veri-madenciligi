@@ -100,8 +100,6 @@ Decision tree ve ChiMerge **hedefi kullanır**. Sınırlar bütün veriden öğr
 1. **Bağımsız hesap:** her katın pipeline'ındaki sınırlar, yalnızca o katın eğitim satırlarıyla ayrıca hesaplanan sınırlarla aynı mı? `fit` kaç satır gördü?
 2. **Doğrulamayı boz:** doğrulama satırlarının yaşlarını ve etiketlerini rastgele karıştırınca sınırlar **değişmemeli**.
 3. **Testin duyarlılığı:** eğitim etiketlerini karıştırınca sınırlar **değişmeli**; yoksa 2. test bir şey kanıtlamazdı.
-
-Konu: Data Leakage önleme.
 """)
 code("""
 def sinirlar(model):
@@ -165,8 +163,6 @@ md("""
 Her one-hot sütununun hedefle chi-square skoru **katın eğitim kısmında** hesaplanır ve en yüksek `k` sütun tutulur.
 
 Chi-square negatif değer kabul etmez. Bu yüzden seçim yalnızca one-hot, yaş aralığı ve ikili sütunlara uygulanır; z-score'lu 8 sürekli sütun aynen geçer (toplam sütun = k + 8).
-
-Konu: Feature Selection – Filter (Chi-Square).
 """)
 code("""
 K_DEGERLERI = [25, 50, 100, 150]
@@ -193,8 +189,6 @@ One-hot sütunları değil **14 özgün özellik grubu** eklenir/çıkarılır.
 - **Backward:** 14 gruptan başlar; her adımda çıkarılınca CV Macro F1 en yüksek kalan grup atılır.
 
 Yolun tamamı çalıştırılır. Her model yalnızca katın eğitim kısmında fit edilir. Ancak grup **seçimi** CV skoruna baktığı için seçilen alt kümenin CV skoru **iyimser** olabilir.
-
-Konu: Forward Feature Selection / Backward Feature Elimination / Attribute Subset Selection.
 """)
 code("""
 onbellek = {frozenset(TUM_GRUPLAR): b6}
@@ -281,8 +275,6 @@ md("""
 Klasik PCA veriyi ortalar; bu, sparse matrisi yoğunlaştırır. **TruncatedSVD** ortalamadan çalışır ve sparse matrisle uygundur. "Açıklanan varyans" bu yöntemde sklearn'ün bileşen varyansı oranıdır.
 
 SVD her katta yalnızca eğitim kısmında fit edilir.
-
-Konu: Dimensionality Reduction – PCA / SVD.
 """)
 code("""
 kodlu = Pipeline(b6_pipeline().steps[:-1])
@@ -372,8 +364,6 @@ Her katın **eğitim kısmından** sınıf oranını koruyan, yerine koymadan (%
 - **Performans:** paralel CV.
 - **Süre:** neden analizinde güvenilir olsun diye **sıralı** (paralel olmadan) ölçülür.
 - **İndirgeme oranı ve bilgi kaybı:** satır, MB, sınıf sayıları ve örnekte hiç kalmayan cins grubu sayısı.
-
-Konu: Data Reduction – Stratified Sampling (SRSWOR within strata).
 """)
 code("""
 def alt_ornek(tr, oran):
@@ -418,8 +408,6 @@ md("""
 - **Drill-down:** bir hücrenin ayrıntısına (yıl → ay) inmek.
 
 2013 (Ekim–Aralık) ve 2025 (Ocak–Mayıs) **kısmi yıllardır**.
-
-Konu: Data Cube Aggregation / Roll-Up / Drill-Down.
 """)
 code("""
 kup_veri = egitim.assign(yil=egitim.intake_datetime.dt.year, ay=egitim.intake_datetime.dt.month, sahiplendirme=(egitim.target == "Adoption").astype(int))
@@ -712,8 +700,6 @@ md("""
 ---
 # 8. Veri kalitesi: öncesi ve sonrası
 Eğitim verisinde (tekrar sayıları ham dosyaların tamamında). Her satırda değişikliğin **yöntemi** yazılıdır.
-
-Konu: Data Quality / Data Auditing.
 """)
 code("""
 h = Hazirlayici(**AYAR).fit(X, y); Xh = h.transform(X)

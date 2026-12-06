@@ -24,8 +24,6 @@ md("""
 md("""
 ## 1. Örneklem
 `train_test_split(..., train_size=300, stratify=target)` ile sınıf oranlarını koruyan örneklem alıyoruz. 300 ziyaret 44.850 çift eder; matrisler görselleştirilebilir.
-
-Konu: Stratified Sampling / Data Matrix.
 """)
 code("""
 import sys
@@ -85,8 +83,6 @@ md("""
 | Supremum | `max |xi − yi|` |
 
 Min–max için min ve max **bu örneklemin** değerleridir (veri matrisi üzerinde betimleme). `intake_month` döngüseldir; 12 ile 1 burada uzak görünür (bir sınırlılık).
-
-Konu: Dissimilarity of Numeric Data / Min-Max Normalization.
 """)
 code("""
 X_ham = ornek[u.SAYISAL].to_numpy(dtype=float)
@@ -168,8 +164,6 @@ Simetriklik veriden hesaplanmaz; **anlama dayalı bir karardır**.
 | Asimetrik ikili uzaklık | `(r+s)/(q+r+s)` | asimetrik grup |
 | Jaccard benzerliği | `q/(q+r+s)` = 1 − asimetrik uzaklık | asimetrik grup |
 | Hamming | farklı konum sayısı `r+s` | 6 özelliğin tamamı |
-
-Konu: Dissimilarity of Binary Attributes.
 """)
 code("""
 oranlar = pd.DataFrame({"1_orani_%": ornek[u.IKILI].mean()*100,
@@ -196,8 +190,6 @@ yorum("ikili")
 md("""
 ## 5. Nominal özellikler – Simple Matching
 **Formül:** `d = (p − m) / p` ; `p` = 4 özellik, `m` = eşleşen sayı.
-
-Konu: Dissimilarity of Nominal Attributes.
 """)
 code("""
 D["basit_eslestirme"] = u.basit_eslestirme(ornek[u.NOMINAL])
@@ -218,8 +210,6 @@ md("""
 | yaşlı | ≥ 2555 (7 yıl) | 4 | 1 |
 
 **Sınırlar bizim seçimimizdir**; türlerin yaşam süreleri farklı olduğu için biyolojik bir standart değildir. `0 years` (eksik adayı) ve varsa negatif yaş bu aşamada "yavru" grubuna düşer; sayıları 1. bölümde.
-
-Konu: Dissimilarity of Ordinal Attributes.
 """)
 code("""
 print(ornek.groupby("yas_grubu").agg(adet=("visit_id","size"), min_gun=("age_days","min"), max_gun=("age_days","max"),
@@ -234,8 +224,6 @@ Cins adını küçük harfe çevirip boşluk ve `/` ile kelimelere ayırıyor, *
 `cos(x, y) = x·y / (‖x‖ ‖y‖)`; uzaklık olarak `1 − cos`.
 
 Önce örneklemdeki ziyaretler, sonra örnek çiftler için eğitimdeki **bütün benzersiz cinsler** incelenir.
-
-Konu: Cosine Similarity.
 """)
 code("""
 M_ornek, sozluk_ornek = u.kelime_torbasi(list(ornek.breed))
@@ -287,8 +275,6 @@ md("""
 3. **`gower_tekrarsiz`** – aynı bilgiyi iki kez saymayan sürüm: 4 sayısal + 4 nominal + cins (kosinüs) + `is_mix`.
 
 **Çift sayma uyarısı:** `is_dog`, `is_cat` ↔ `animal_type`; `is_stray` ↔ `intake_type`; `is_injured_or_sick` ↔ `intake_condition`; `is_intact` ↔ `sex_upon_intake`; `yas_z` ↔ `age_days`. `gower_tam` bu bilgilere fazladan ağırlık verir.
-
-Konu: Dissimilarity of Mixed Types / Gower Distance.
 """)
 md("""
 ### 8a. Paket uyumluluğu ve doğrulama
@@ -330,8 +316,6 @@ yorum("gower")
 md("""
 ## 9. Benzerlik ve uzaklık matrisleri
 Bütün matrisleri kontrol edip kaydediyoruz (uzaklık: köşegen 0, simetrik). Benzerlik matrisi örneği: Jaccard ve kosinüs.
-
-Konu: Dissimilarity Matrix / Similarity Matrix.
 """)
 code("""
 (RESULTS / "stage5_matrices").mkdir(exist_ok=True)

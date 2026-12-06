@@ -51,8 +51,6 @@ md("""
 Eğitim satırlarını alıyor, veriden öğrenmeyen kuralları (`temel_ozellikler`) uyguluyor ve 5 katı oluşturuyoruz.
 
 `visit_number` yalnızca **o ana kadarki** girişlerden hesaplanır.
-
-Konu: Cross-Validation / Data Leakage önleme.
 """)
 code("""
 import sys, json
@@ -157,8 +155,6 @@ def deney1_pipeline():
 md("""
 ## 1. Referans ve sırası belirsiz 483 ziyaret
 Önce Deney I yapılandırmasının CV sonucunu (referans) ölçüyoruz. Sonra sırası belirsiz ziyaretleri **yalnızca eğitim katlarından** çıkarıyoruz; doğrulama katları aynı kalıyor (adil karşılaştırma).
-
-Konu: Data Cleaning / Data Auditing.
 """)
 code("""
 ref = calistir("01_belirsiz", "referans (Deney I girdileri, tümü)", deney1_pipeline())
@@ -175,8 +171,6 @@ md("""
 küçük harf → boşluk temizliği → `/` parçalarını alfabetik sıralama → `Mix` bilgisini `is_mix` özelliğine taşıma.
 
 Bu satır bazında bir kuraldır; veriden bir şey öğrenmez. Benzersiz değer sayıları adım adım gösterilir.
-
-Konu: Inconsistent Data / Data Value Conflict Resolution.
 """)
 code("""
 from onisleme import metin_temizle, parcalar
@@ -209,8 +203,6 @@ md("""
 **Bir ikilem:** Parçalar alfabetik sıralandığı için "ilk parça" kayıttaki ilk yazılan cins değil, alfabede önce gelendir. Bu yüzden **özgün sıradaki ilk parça** ile de karşılaştırıyoruz.
 
 Nadir cins listesi her katta yalnızca o katın eğitim kısmından öğrenilir.
-
-Konu: Concept Hierarchy Generation.
 """)
 code("""
 print("Alfabetik ve özgün sıra ana cinsi farklı olan kayıt:", int((X.ana_cins_alfabetik != X.ana_cins_ozgun_sira).sum()),
@@ -239,8 +231,6 @@ md("""
 **Otomatik hiyerarşi kuralı:** En çok farklı değere sahip öznitelik hiyerarşinin **en alt** düzeyine, en az farklı değere sahip olan **en üstüne** konur.
 
 Şehir düzeyinde 50'den az görülenler `other location` olur (eğitim katından öğrenilir).
-
-Konu: Concept Hierarchy Generation (automatic, based on distinct values).
 """)
 code("""
 eyalet = X.sehir.str.extract(r"\\(([a-z]{2})\\)")[0].fillna("(eyalet yazılmamış)")
@@ -267,8 +257,6 @@ yorum("04")
 md("""
 ## 5. Hiyerarşinin boyuta etkisi
 Her özellik için önce/sonra benzersiz değer sayısı ve one-hot sütun sayısı (eğitimin tamamında öğrenilerek).
-
-Konu: Data Reduction / High-Dimensional Data.
 """)
 code("""
 h = Hazirlayici(ana_cins=ANA_CINS).fit(X)
@@ -292,8 +280,6 @@ yorum("05")
 md("""
 ## 6. Cinsiyet: iki özelliğe bölme ve Unknown
 `sex_upon_intake` → `cinsiyet` (male/female/unknown) + `kisirlik` (intact/neutered/unknown). Sonra `unknown`'u **ayrı kategori** bırakmak ile **mod ile doldurmayı** karşılaştırıyoruz.
-
-Konu: Feature Construction / Mode Imputation / Disguised Missing Values.
 """)
 code("""
 print(pd.crosstab(X.cinsiyet, X.kisirlik).to_string())
@@ -313,8 +299,6 @@ yorum("06")
 md("""
 ## 7. Geçersiz yaşlar: neden IQR değil, mantık kontrolü?
 Mantık kuralı: **negatif** yaş (bütün türler) veya **köpek/kedide 25 yıldan büyük** yaş geçersizdir. Kuş, sürüngen ve diğer türlerde üst sınır uygulanmaz (uzun yaşayabilirler). Aynı kayıtların IQR ve z-score ile yakalanıp yakalanmadığını gösteriyoruz.
-
-Konu: Incorrect Data / Outlier Detection (IQR, Z-Score).
 """)
 code("""
 yas = X.yas_ham
@@ -349,8 +333,6 @@ Yaş özelliği (`age_days`, geçici z-score ile) modele ekleniyor.
 **Doldurma yöntemleri:** ortalama, medyan, mod, **tahmin tabanlı** (aynı tür + cins grubunun medyanı; yoksa türün medyanı).
 
 Geçersiz yaşlar iki seçenekte de eksiktir. Tüm değerler yalnızca eğitim katından öğrenilir.
-
-Konu: Missing Value Imputation / Disguised Missing Values.
 """)
 code("""
 print("Eğitimde geçersiz yaş:", int(X.yas_gecersiz.sum()), "| '0 years':", int((X.yas_ham == 0).sum()))
@@ -394,8 +376,6 @@ Geçersizler temizlendikten ve eksikler doldurulduktan sonra IQR ve z-score tesp
 - **olduğu gibi**
 - **sınırlama (capping):** IQR sınırlarına veya z=3 sınırlarına kırpma (eşikler eğitim katından)
 - **log dönüşümü:** `log(1 + yaş)`
-
-Konu: Outlier Detection and Treatment / Data Transformation.
 """)
 code("""
 h_ = Hazirlayici(ana_cins=ANA_CINS, sifir_yas=SIFIR, doldurma=DOLDURMA).fit(X)
@@ -431,8 +411,6 @@ md("""
 - **sin/cos:** daire üzerinde iki sütun (23 ile 0 komşu)
 
 Hepsinde `is_weekend` de eklenir.
-
-Konu: Feature Generation.
 """)
 code("""
 AYAR = dict(ana_cins=ANA_CINS, cinsiyet_bilinmeyen=SEKS, sifir_yas=SIFIR, doldurma=DOLDURMA, yas_aykiri=AYKIRI)
@@ -457,8 +435,6 @@ md("""
 Önce `visit_number` (yalnızca o ana kadarki giriş sayısı), sonra `renk_sayisi` ekliyoruz.
 
 `is_mix` 2. adımdan beri modeldedir.
-
-Konu: Feature Generation.
 """)
 code("""
 def tam_pipe(kat_cikar=(), say_cikar=(), ikili_cikar=(), say_ek=()):
@@ -478,8 +454,6 @@ yorum("11")
 md("""
 ## 12. Fazlalık (redundancy) analizi
 Kategorik özellikler arasında düzeltilmiş Cramér's V; sayısal ve ikili yeni özellikler arasında Pearson ve Spearman. Sonra fazlalık adaylarını **CV ile** çıkarıp etkisine bakıyoruz.
-
-Konu: Correlation-Based Redundancy Analysis / Redundant Attribute Removal.
 """)
 code("""
 Xs = Hazirlayici(**AYAR).fit(X).transform(X)
