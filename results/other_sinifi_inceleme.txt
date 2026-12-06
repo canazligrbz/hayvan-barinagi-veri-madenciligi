@@ -1,0 +1,36 @@
+train 138006 Other: 794
+
+== ['intake_type', 'animal_type'] | hücre (n>=30): 19 | en yüksek Other payı: 0.12
+                              n  other  euth  other_pay  euth_pay
+intake_type   animal_type                                        
+Public Assist Other         275     33   158      0.120     0.575
+Wildlife      Bird          115     11    66      0.096     0.574
+Public Assist Bird          166     15     9      0.090     0.054
+Wildlife      Other        5034    419  4555      0.083     0.905
+
+== ['intake_type', 'animal_type', 'intake_condition'] | hücre (n>=30): 63 | en yüksek Other payı: 0.122
+                                              n  other  euth  other_pay  euth_pay
+intake_type   animal_type intake_condition                                       
+Public Assist Other       Normal            238     29   134      0.122     0.563
+Wildlife      Bird        Injured            94      9    61      0.096     0.649
+Public Assist Bird        Normal            163     15     6      0.092     0.037
+Wildlife      Other       Injured           887     79   789      0.089     0.890
+
+== ['intake_type', 'cins_grubu', 'intake_condition', 'kisirlik'] | hücre (n>=30): 427 | en yüksek Other payı: 0.195
+                                                       n  other  euth  other_pay  euth_pay
+intake_type   cins_grubu  intake_condition kisirlik                                       
+Public Assist other other Normal           unknown    41      8     6      0.195     0.146
+Stray         bat         Normal           unknown    34      6    28      0.176     0.824
+Wildlife      bat         Injured          unknown   217     31   186      0.143     0.857
+Public Assist chicken     Normal           intact    102     13     5      0.127     0.049
+
+test Other n: 199 | ort P(Other) gerçek Other: 0.0852 | diğerleri: 0.0054
+P(Other) max (tüm test): 0.561 | gerçek Other'larda max: 0.346 | medyan: 0.0693
+gerçek Other'larda Other kaçıncı olasılık (sayı): {2.0: 111, 3.0: 20, 4.0: 14, 5.0: 54}
+tahmin dağılımı (gerçek Other): {'Euthanasia/Died': 122, 'Adoption': 39, 'Transfer': 31, 'Return to Owner': 7}
+P(Other) en yüksek %1: 346 kayıt | içinde gerçek Other: 54 → precision 0.156 | tüm Other'ların 0.271 'ü
+
+Other içinde outcome_type: {'Disposal': 696, 'Missing': 70, 'Relocate': 22, 'Stolen': 4, 'Lost': 2}
+Other içinde intake_type %: {'Wildlife': 54.2, 'Stray': 32.6, 'Public Assist': 9.2, 'Owner Surrender': 3.3, 'Abandoned': 0.5, 'Euthanasia Request': 0.3}
+Other içinde animal_type %: {'Other': 59.8, 'Cat': 22.2, 'Dog': 13.9, 'Bird': 4.2}
+Wildlife eğitimde sonuç %: {'Euthanasia/Died': 89.7, 'Other': 8.3, 'Transfer': 1.7, 'Adoption': 0.1, 'Return to Owner': 0.1} n= 5151
