@@ -1,0 +1,6 @@
+﻿secenek,macro_f1,bal_acc,accuracy,fark_macro_f1,esik_std,sonuc,kat_artis,sutun,n_iter_katlar,yakinsadi
+z-score,0.4605 ± 0.0049,0.4408 ± 0.0036,0.6194,0.0,0.0049,(karşılaştırma tabanı),-,241,264 232 255 281 290,True
+ölçeklemesiz (bilgi),0.4566 ± 0.0033,0.4379 ± 0.0024,0.6177,-0.0039,0.0049,fark yok,1/5,241,5000 5000 5000 5000 5000,False
+min-max,0.4605 ± 0.0048,0.4409 ± 0.0034,0.6195,0.0,0.0049,fark yok,2/5,241,281 286 295 282 283,True
+decimal scaling,0.4587 ± 0.0030,0.4376 ± 0.0021,0.6186,-0.0018,0.0049,fark yok,1/5,241,317 302 319 289 312,True
+ortalama mutlak sapma,0.4608 ± 0.0051,0.4413 ± 0.0036,0.6197,0.0003,0.0051,fark yok,4/5,241,340 391 305 374 359,True

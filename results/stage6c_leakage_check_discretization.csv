@@ -1,0 +1,13 @@
+﻿yontem,kat,egitim_satiri,fit_gordugu_satir,1_bagimsiz_hesapla_ayni,2_dogrulama_bozulunca_degismedi,3_egitim_etiketi_bozulunca_degisti,sinirlar_gun
+decision tree,1,110405,110405,True,True,True,"2.5, 17.5, 24.5, 29, 105, 315, 547.5, 912.5, 3832.5"
+decision tree,2,110404,110404,True,True,True,"2.5, 17.5, 24.5, 29, 105, 315, 547.5, 912.5, 3832.5"
+decision tree,3,110405,110405,True,True,True,"1.5, 17.5, 24.5, 29, 105, 315, 547.5, 912.5, 3832.5"
+decision tree,4,110405,110405,True,True,True,"1.5, 17.5, 24.5, 29, 105, 315, 547.5, 912.5, 3832.5"
+decision tree,5,110405,110405,True,True,True,"1.5, 17.5, 24.5, 29, 105, 315, 547.5, 912.5, 3467.5"
+decision tree,tüm eğitim,138006,138006,,,,"1.5, 17.5, 24.5, 29, 105, 315, 547.5, 912.5, 3832.5"
+ChiMerge,1,110405,110405,True,True,True,"21, 28, 35, 60, 120, 180, 330, 730, 3285"
+ChiMerge,2,110404,110404,True,True,True,"14, 21, 28, 35, 60, 180, 330, 730, 3285"
+ChiMerge,3,110405,110405,True,True,True,"21, 28, 35, 60, 120, 180, 330, 730, 3285"
+ChiMerge,4,110405,110405,True,True,True,"14, 21, 28, 35, 60, 180, 330, 730, 4015"
+ChiMerge,5,110405,110405,True,True,True,"21, 28, 35, 60, 120, 180, 330, 730, 3285"
+ChiMerge,tüm eğitim,138006,138006,,,,"14, 21, 28, 35, 60, 180, 330, 730, 3285"

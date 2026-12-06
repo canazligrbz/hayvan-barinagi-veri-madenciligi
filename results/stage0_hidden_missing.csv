@@ -1,0 +1,15 @@
+﻿tablo,sutun,yazilan_deger,adet
+Intakes,Name,(boş hücre),49991
+Intakes,Name,Unknown,97
+Intakes,Intake Condition,Unknown,48
+Intakes,Sex upon Intake,NULL,1
+Intakes,Sex upon Intake,Unknown,13541
+Intakes,Breed,Unknown,9
+Outcomes,Name,(boş hücre),49784
+Outcomes,Name,Unknown,96
+Outcomes,Outcome Type,(boş hücre),46
+Outcomes,Outcome Subtype,(boş hücre),94115
+Outcomes,Sex upon Outcome,NULL,1
+Outcomes,Sex upon Outcome,Unknown,13505
+Outcomes,Age upon Outcome,NULL,9
+Outcomes,Breed,Unknown,9

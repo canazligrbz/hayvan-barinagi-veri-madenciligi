@@ -1,0 +1,11 @@
+﻿adim,secilen,neden,macro_f1
+01 belirsiz ziyaretler,"referans (Deney I girdileri, tümü)",daha iyi olduğu gösterilen aday yok → önceden belirlenen tercih,0.4562
+02 metin standartlaştırma,standart cins + renk + is_mix,hata düzeltmesi: CV'den bağımsız uygulanır,0.4562
+03 cins/renk hiyerarşisi,"hiyerarşi, alfabetik ilk parça",hiyerarşi istenen adım; sıra seçimi: daha iyi olduğu gösterilen aday yok → önceden belirlenen tercih,0.455
+04 şehir özelliği,+ şehir grubu,kötüleştirmiyor → tutulur (eleme 6C'de),0.4554
+06 cinsiyet,"ayrılmış, unknown ayrı kategori",bölme istenen adım; unknown için: CV'de de diğer seçenek(ler)den standart sapmadan fazla iyi,0.4552
+08 0 years + doldurma,(a) 1 yaş altı + medyan,daha iyi olduğu gösterilen aday yok → önceden belirlenen tercih,0.4571
+09 yaş aykırıları,olduğu gibi,daha iyi olduğu gösterilen aday yok → önceden belirlenen tercih,0.4571
+10 zaman gösterimi,zaman: sin/cos + is_weekend,daha iyi olduğu gösterilen aday yok → önceden belirlenen tercih,0.4593
+11 visit_number + renk_sayisi,+ visit_number + renk_sayisi,istenen özellikler; kötüleştirmedikçe tutulur,0.4605
+12 fazlalık,6A son yapılandırma,"çıkarılan: animal_type, is_weekend",0.4605

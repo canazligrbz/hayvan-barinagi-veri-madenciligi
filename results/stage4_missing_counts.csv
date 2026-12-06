@@ -1,0 +1,12 @@
+﻿tablo,sutun,gerçek boş,NULL,Unknown,0 years
+Intakes,Name,49991,0,97,0
+Intakes,Intake Condition,0,0,48,0
+Intakes,Sex upon Intake,0,1,13541,0
+Intakes,Age upon Intake,0,0,0,1268
+Intakes,Breed,0,0,9,0
+Outcomes,Name,49784,0,96,0
+Outcomes,Outcome Type,46,0,0,0
+Outcomes,Outcome Subtype,94115,0,0,0
+Outcomes,Sex upon Outcome,0,1,13505,0
+Outcomes,Age upon Outcome,0,9,0,272
+Outcomes,Breed,0,0,9,0

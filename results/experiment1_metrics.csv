@@ -1,0 +1,39 @@
+﻿metrik,sinif,deger
+accuracy,genel,0.6160222595791548
+balanced_accuracy,genel,0.43726004215891995
+precision,macro,0.6642887400542665
+recall,macro,0.43726004215891995
+f1,macro,0.4596572648445928
+precision,Adoption,0.60395512610547
+recall,Adoption,0.8787156728420802
+f1,Adoption,0.7158768290019655
+roc_auc_ovr,Adoption,0.7376021887425792
+destek,Adoption,16787.0
+precision,Transfer,0.6091664568118862
+recall,Transfer,0.2501033912324235
+f1,Transfer,0.35461408781059883
+roc_auc_ovr,Transfer,0.7147578013535882
+destek,Transfer,9672.0
+precision,Return to Owner,0.6120957022596367
+recall,Return to Owner,0.5147168405365127
+f1,Return to Owner,0.5591985428051002
+roc_auc_ovr,Return to Owner,0.870555184676755
+destek,Return to Owner,5368.0
+precision,Euthanasia/Died,0.829559748427673
+recall,Euthanasia/Died,0.5327140549273021
+f1,Euthanasia/Died,0.6487948844072798
+roc_auc_ovr,Euthanasia/Died,0.8850842061180703
+destek,Euthanasia/Died,2476.0
+precision,Other,0.6666666666666666
+recall,Other,0.010050251256281407
+f1,Other,0.019801980198019802
+roc_auc_ovr,Other,0.912371231430452
+destek,Other,199.0
+roc_auc_ovr,macro,0.8240741224642889
+egitim_suresi_sn,genel,6.525215299800038
+kodlama_suresi_sn,genel,0.10483430000022054
+tahmin_suresi_sn,genel,0.061168999876827
+sutun_sayisi,genel,3390.0
+iterasyon,genel,340.0
+egitim_kaydi,genel,138005.0
+test_kaydi,genel,34502.0

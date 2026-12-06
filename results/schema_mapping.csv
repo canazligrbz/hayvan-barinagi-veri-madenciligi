@@ -1,0 +1,16 @@
+﻿ortak_ad,intake_sutunu,outcome_sutunu,iliski,model_kullanimi
+animal_id,Animal ID,Animal ID,ortak - birleştirme anahtarı,Girdi değil; eşleştirme ve gruplu ayırma
+name,Name,Name,ortak,Yalnızca intake değeri kullanılabilir
+datetime,DateTime,DateTime,"aynı ad, farklı olay",Giriş zamanı kullanılabilir; çıkış zamanı yalnızca eşleştirme
+monthyear,MonthYear,MonthYear,"aynı ad, farklı olay ve format",Çıkış değeri yasak; giriş değeri DateTime'dan üretilebilir
+animal_type,Animal Type,Animal Type,ortak,Intake değeri; outcome değeri tutarlılık kontrolü
+breed,Breed,Breed,ortak,Intake değeri; outcome değeri tutarlılık kontrolü
+color,Color,Color,ortak,Intake değeri; outcome değeri tutarlılık kontrolü
+sex,Sex upon Intake,Sex upon Outcome,"benzer, farklı zaman",Intake girdi olabilir; outcome YASAK
+age,Age upon Intake,Age upon Outcome,"benzer, farklı zaman",Intake girdi olabilir; outcome YASAK
+found_location,Found Location,,yalnızca intake,Girdi olabilir
+intake_type,Intake Type,,yalnızca intake,Girdi olabilir
+intake_condition,Intake Condition,,yalnızca intake,Girdi olabilir
+date_of_birth,,Date of Birth,yalnızca outcome,YASAK
+outcome_type,,Outcome Type,yalnızca outcome,HEDEF (girdi değil)
+outcome_subtype,,Outcome Subtype,yalnızca outcome,YASAK

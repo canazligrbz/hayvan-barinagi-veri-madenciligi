@@ -1,0 +1,12 @@
+﻿olcut,deney_I,deney_II,fark
+Accuracy,0.616,0.6312,0.0152
+Balanced Accuracy,0.4373,0.4543,0.017
+Macro Precision,0.6643,0.5321,-0.1322
+Macro Recall,0.4373,0.4543,0.017
+Macro F1,0.4597,0.4764,0.0167
+Macro ROC-AUC (OvR),0.8241,0.8425,0.0185
+"Model eğitim süresi (sn, tek ölçüm)",6.6527,6.1579,-0.4948
+"Hazırlık süresi (sn, tek ölçüm)",0.0879,0.4893,0.4013
+İterasyon sayısı,340.0,268.0,-72.0
+Model sütunu,3390.0,266.0,-3124.0
+Eğitim satırı,138005.0,138006.0,1.0

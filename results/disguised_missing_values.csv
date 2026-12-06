@@ -1,0 +1,22 @@
+﻿tablo,sutun,yazilan_deger,tur,adet,oran_%
+Intakes,Name,(boş hücre),gercek_bos,49991,28.762
+Intakes,Name,Unknown,tam_eslesme,97,0.056
+Intakes,Name,Nan,tam_eslesme,1,0.001
+Intakes,Name,...unknown...,icinde_geciyor,1,0.001
+Intakes,Found Location,...unknown...,icinde_geciyor,63,0.036
+Intakes,Intake Condition,Unknown,tam_eslesme,48,0.028
+Intakes,Sex upon Intake,Unknown,tam_eslesme,13541,7.791
+Intakes,Sex upon Intake,NULL,tam_eslesme,1,0.001
+Intakes,Breed,Unknown,tam_eslesme,9,0.005
+Intakes,Breed,...unknown...,icinde_geciyor,6,0.003
+Outcomes,Name,(boş hücre),gercek_bos,49784,28.649
+Outcomes,Name,Unknown,tam_eslesme,96,0.055
+Outcomes,Name,Nan,tam_eslesme,1,0.001
+Outcomes,Name,...unknown...,icinde_geciyor,1,0.001
+Outcomes,Outcome Type,(boş hücre),gercek_bos,46,0.026
+Outcomes,Outcome Subtype,(boş hücre),gercek_bos,94115,54.159
+Outcomes,Sex upon Outcome,Unknown,tam_eslesme,13505,7.772
+Outcomes,Sex upon Outcome,NULL,tam_eslesme,1,0.001
+Outcomes,Age upon Outcome,NULL,tam_eslesme,9,0.005
+Outcomes,Breed,Unknown,tam_eslesme,9,0.005
+Outcomes,Breed,...unknown...,icinde_geciyor,6,0.003

@@ -1,0 +1,10 @@
+﻿secenek,macro_f1,bal_acc,fark_macro_f1,esik_std,sonuc,bilgi_artan_kat,sutun,max_iter,yakinsadi
+"ayrılmış, unknown ayrı kategori",0.4552 ± 0.0025,0.4352 ± 0.0021,0.0,0.0025,(karşılaştırma tabanı),-,237,300,True
+(a) 1 yaş altı + ortalama,0.4570 ± 0.0029,0.4386 ± 0.0026,0.0018,0.0029,fark yok,5/5,238,307,True
+(a) 1 yaş altı + medyan,0.4571 ± 0.0028,0.4386 ± 0.0026,0.0019,0.0028,fark yok,5/5,238,296,True
+(a) 1 yaş altı + mod,0.4572 ± 0.0029,0.4387 ± 0.0027,0.0019,0.0029,fark yok,5/5,238,296,True
+(a) 1 yaş altı + grup,0.4570 ± 0.0030,0.4385 ± 0.0026,0.0018,0.003,fark yok,5/5,238,303,True
+(b) eksik + ortalama,0.4570 ± 0.0028,0.4385 ± 0.0025,0.0017,0.0028,fark yok,5/5,238,279,True
+(b) eksik + medyan,0.4570 ± 0.0029,0.4386 ± 0.0026,0.0018,0.0029,fark yok,5/5,238,267,True
+(b) eksik + mod,0.4571 ± 0.0030,0.4386 ± 0.0026,0.0018,0.003,fark yok,5/5,238,258,True
+(b) eksik + grup,0.4571 ± 0.0029,0.4387 ± 0.0026,0.0019,0.0029,fark yok,5/5,238,266,True

@@ -1,0 +1,8 @@
+﻿olcu_1,olcu_2,fark_puan,yaklasik_std_hata,fark_2_std_hatadan_buyuk
+euclidean_ham,euclidean_olcekli,1.2282539682539682,1.5122494198061722,False
+manhattan_ham,manhattan_olcekli,1.823943833943834,1.4829801944657643,False
+gower_tam,gower_tekrarsiz,0.9333333333333333,0.9285432103552539,False
+gower_tam,gower_paket,0.43333333333333335,0.7102032829298631,False
+gower_tam,basit_eslestirme,1.6437474068504674,1.0300557524509255,False
+gower_tam,euclidean_ham,10.673968253968253,1.8996711909696131,True
+ikili_asimetrik,ikili_simetrik,3.860716032901369,1.0723870289986734,True

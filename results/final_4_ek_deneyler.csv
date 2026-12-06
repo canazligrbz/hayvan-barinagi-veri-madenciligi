@@ -1,0 +1,5 @@
+﻿deney,sutun,CV_macro_f1,CV_bal_acc,CV_accuracy,CV_yakinsadi,TEST_macro_f1,TEST_bal_acc,TEST_accuracy,TEST_macro_precision,TEST_macro_auc,TEST_yakinsadi,n_iter,model_sn,hazirlik_sn
+FINAL Deney II,266,0.4801 ± 0.0049,0.4574 ± 0.0032,0.6331,True,0.4764,0.4543,0.6312,0.5321,0.8425,True,268,6.16,0.49
+(a) Final + random oversampling,266,0.4518 ± 0.0038,0.5563 ± 0.0080,0.5602,True,0.4501,0.5607,0.5578,0.4435,0.829,True,335,19.44,0.7
+(b) Final + class_weight='balanced',266,0.4526 ± 0.0042,0.5576 ± 0.0079,0.5613,True,0.4502,0.5608,0.5581,0.4429,0.8299,True,280,6.8,0.5
+(c) Final + has_name (olası sızıntı),267,0.5112 ± 0.0047,0.4862 ± 0.0036,0.6683,True,0.5078,0.4831,0.6676,0.5541,0.8605,True,298,7.24,0.49

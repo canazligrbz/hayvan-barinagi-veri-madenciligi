@@ -1,0 +1,37 @@
+﻿metrik,sinif,deger
+accuracy,genel,0.6312097849400035
+balanced_accuracy,genel,0.4542510046841948
+precision,macro,0.5320694492566158
+recall,macro,0.4542510046841947
+f1,macro,0.4763893134225735
+precision,Adoption,0.6252783235101507
+recall,Adoption,0.8531601834753083
+f1,Adoption,0.7216567570291242
+roc_auc_ovr,Adoption,0.7650082845546938
+destek,Adoption,16787.0
+precision,Transfer,0.6076850984067479
+recall,Transfer,0.3351943755169562
+f1,Transfer,0.4320650363163857
+roc_auc_ovr,Transfer,0.7345335252421179
+destek,Transfer,9672.0
+precision,Return to Owner,0.624451273046532
+recall,Return to Owner,0.5299925484351714
+f1,Return to Owner,0.5733575171301895
+roc_auc_ovr,Return to Owner,0.8894350186153565
+destek,Return to Owner,5368.0
+precision,Euthanasia/Died,0.8029325513196481
+recall,Euthanasia/Died,0.552907915993538
+f1,Euthanasia/Died,0.6548672566371682
+roc_auc_ovr,Euthanasia/Died,0.8977999070222326
+destek,Euthanasia/Died,2476.0
+precision,Other,0.0
+recall,Other,0.0
+f1,Other,0.0
+roc_auc_ovr,Other,0.9259064614387565
+destek,Other,199.0
+roc_auc_ovr,macro,0.8425366393746314
+model_sn,genel,6.157901800004765
+hazirlik_sn,genel,0.4892525998875499
+n_iter,genel,268.0
+sutun,genel,266.0
+egitim_satiri,genel,138006.0

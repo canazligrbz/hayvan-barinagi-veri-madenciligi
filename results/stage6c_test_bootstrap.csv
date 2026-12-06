@@ -1,0 +1,13 @@
+﻿karsilastirma,metrik,fark,%2.5,%97.5,0_iceriyor
+FINAL Deney II − 0 Orijinal (Deney I),macro_f1,0.016732048577980718,0.009823649395464349,0.022002362190077007,False
+FINAL Deney II − 0 Orijinal (Deney I),balanced_accuracy,0.016990962525274766,0.012665122854949149,0.02059984755818942,False
+FINAL Deney II − 0 Orijinal (Deney I),accuracy,0.015187525360848664,0.01158486247268172,0.018571659721592932,False
+(a) Final + random oversampling − FINAL Deney II,macro_f1,-0.02627543676729388,-0.03366541016262509,-0.018558739120463883,False
+(a) Final + random oversampling − FINAL Deney II,balanced_accuracy,0.10648132404375449,0.09146047882709615,0.1220783997711786,False
+(a) Final + random oversampling − FINAL Deney II,accuracy,-0.07341603385310991,-0.07859281681621115,-0.06827930445146836,False
+(b) Final + class_weight='balanced' − FINAL Deney II,macro_f1,-0.026196555158146173,-0.033651046355741766,-0.018282351875863273,False
+(b) Final + class_weight='balanced' − FINAL Deney II,balanced_accuracy,0.1065419608559191,0.0916144581245621,0.1222869406964542,False
+(b) Final + class_weight='balanced' − FINAL Deney II,accuracy,-0.0731261955828647,-0.07824032742384711,-0.0678243531205968,False
+(c) Final + has_name (olası sızıntı) − FINAL Deney II,macro_f1,0.03144143682261136,0.028844531543535137,0.0343960357384122,False
+(c) Final + has_name (olası sızıntı) − FINAL Deney II,balanced_accuracy,0.028865452059808228,0.02656130750442505,0.03157687136548279,False
+(c) Final + has_name (olası sızıntı) − FINAL Deney II,accuracy,0.03640368674279759,0.03302176175236213,0.040082620084096104,False

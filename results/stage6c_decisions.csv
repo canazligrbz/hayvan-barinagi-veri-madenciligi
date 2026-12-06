@@ -1,0 +1,5 @@
+﻿adim,temsilci,finale_girdi
+özellik seçimi,backward (12 grup),False
+boyut indirgeme,FS temsilcisi + SVD n=100,False
+veri indirgeme,gösterim,False
+FINAL,6B yapılandırması (tam küme),True

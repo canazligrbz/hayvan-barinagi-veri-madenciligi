@@ -1,0 +1,21 @@
+﻿metrik,sinif,FINAL Deney II,(a) Final + random oversampling,(b) Final + class_weight='balanced',(c) Final + has_name (olası sızıntı)
+recall,Adoption,0.8532,0.5835,0.5842,0.8489
+recall,Transfer,0.3352,0.4283,0.4286,0.4647
+recall,Return to Owner,0.53,0.7636,0.763,0.5393
+recall,Euthanasia/Died,0.5529,0.4402,0.4402,0.5626
+recall,Other,0.0,0.5879,0.5879,0.0
+precision,Adoption,0.6253,0.7125,0.7125,0.666
+precision,Transfer,0.6077,0.5626,0.5623,0.6569
+precision,Return to Owner,0.6245,0.447,0.4479,0.6378
+precision,Euthanasia/Died,0.8029,0.4246,0.4199,0.8099
+precision,Other,0.0,0.0708,0.072,0.0
+f1,Adoption,0.7217,0.6416,0.642,0.7464
+f1,Transfer,0.4321,0.4864,0.4864,0.5444
+f1,Return to Owner,0.5734,0.5639,0.5645,0.5844
+f1,Euthanasia/Died,0.6549,0.4323,0.4298,0.664
+f1,Other,0.0,0.1264,0.1283,0.0
+roc_auc_ovr,Adoption,0.765,0.7609,0.7612,0.7974
+roc_auc_ovr,Transfer,0.7345,0.7115,0.7118,0.7754
+roc_auc_ovr,Return to Owner,0.8894,0.8834,0.8839,0.8967
+roc_auc_ovr,Euthanasia/Died,0.8978,0.8799,0.8813,0.9089
+roc_auc_ovr,Other,0.9259,0.9094,0.9114,0.924

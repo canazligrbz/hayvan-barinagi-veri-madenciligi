@@ -1,0 +1,6 @@
+﻿target,test,train,test_%,train_%
+Adoption,16787,67149,48.66,48.66
+Transfer,9672,38687,28.03,28.03
+Return to Owner,5368,21472,15.56,15.56
+Euthanasia/Died,2476,9904,7.18,7.18
+Other,199,794,0.58,0.58

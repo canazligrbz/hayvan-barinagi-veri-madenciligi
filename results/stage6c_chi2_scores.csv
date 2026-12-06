@@ -1,0 +1,259 @@
+﻿sutun,chi2,secildi_k25
+onehot__intake_type_Wildlife,58883.91097708865,True
+onehot__cins_grubu_bat,39160.64217936272,True
+onehot__kisirlik_unknown,38057.832467089494,True
+onehot__cinsiyet_unknown,38057.832467089494,True
+onehot__intake_type_Public Assist,13972.258854302765,True
+onehot__cins_grubu_raccoon,12835.787711956425,True
+onehot__kisirlik_neutered,9306.036267626961,True
+onehot__intake_condition_Sick,8573.19091615188,True
+yas_bin__yas_araligi_4,7419.420007088837,True
+yas_bin__yas_araligi_1,6915.096811896481,True
+onehot__intake_condition_Injured,6610.756508271382,True
+yas_bin__yas_araligi_8,6596.841829974481,True
+onehot__cins_grubu_domestic shorthair,6337.3274858299155,True
+onehot__intake_type_Owner Surrender,4833.763664628541,True
+onehot__kisirlik_intact,4648.7199662820985,True
+onehot__ana_renk_alfabetik_brown,4240.305471671973,True
+onehot__cins_grubu_opossum,2966.9716397192024,True
+onehot__cins_grubu_skunk,2634.8406802968793,True
+yas_bin__yas_araligi_9,2425.177120613347,True
+onehot__intake_condition_Normal,2203.277459187835,True
+yas_bin__yas_araligi_2,2068.6341272812156,True
+onehot__intake_type_Stray,1971.4770457188852,True
+onehot__intake_condition_Nursing,1938.0102422466023,True
+onehot__cins_grubu_pit bull,1935.2591513039624,True
+onehot__cins_grubu_fox,1918.5274782544495,True
+onehot__cinsiyet_female,1881.7775250185648,False
+onehot__ana_renk_alfabetik_brown tabby,1805.0416289524212,False
+onehot__cinsiyet_male,1799.5985688283956,False
+onehot__intake_type_Euthanasia Request,1659.0616177031475,False
+onehot__cins_grubu_squirrel,1532.7573268187057,False
+yas_bin__yas_araligi_7,1377.0400999121155,False
+onehot__intake_condition_Neonatal,1320.764271347141,False
+onehot__ana_renk_alfabetik_gray,1094.0576946289752,False
+yas_bin__yas_araligi_3,959.1398729512392,False
+yas_bin__yas_araligi_5,850.0627357747451,False
+onehot__cins_grubu_labrador retriever,813.7575361044181,False
+onehot__ana_renk_alfabetik_orange tabby,752.1155727779598,False
+onehot__cins_grubu_german shepherd,736.1564395462543,False
+onehot__ana_renk_alfabetik_tan,720.2572351767185,False
+yas_bin__yas_araligi_6,673.3621261678036,False
+onehot__cins_grubu_chihuahua shorthair,529.7376596378855,False
+ikili__is_mix,508.9402633506095,False
+onehot__ana_renk_alfabetik_blue tabby,498.7598696343412,False
+onehot__cins_grubu_shih tzu,480.2402988917778,False
+onehot__cins_grubu_domestic medium hair,479.33102443594134,False
+onehot__cins_grubu_siberian husky,473.02397931118634,False
+onehot__ana_renk_alfabetik_brown brindle,439.3733701991207,False
+onehot__ana_renk_alfabetik_white,411.7256155521202,False
+onehot__ana_renk_alfabetik_tortie,381.29944704001156,False
+onehot__ana_renk_alfabetik_torbie,350.64684658603744,False
+onehot__cins_grubu_other bird,321.5681373927267,False
+yas_bin__yas_araligi_0,316.7825631915817,False
+onehot__ana_renk_alfabetik_calico,305.78550371603995,False
+onehot__intake_condition_Aged,299.5702735100471,False
+onehot__cins_grubu_miniature poodle,283.77262285308655,False
+onehot__cins_grubu_australian cattle dog,282.253798380052,False
+onehot__ana_renk_alfabetik_red,263.517058646795,False
+onehot__cins_grubu_guinea pig,253.0532499479381,False
+onehot__ana_renk_alfabetik_tricolor,251.13756398269652,False
+onehot__cins_grubu_boxer,244.2843075610901,False
+onehot__ana_renk_alfabetik_gray tabby,241.5531941891877,False
+onehot__ana_renk_alfabetik_cream tabby,223.8641573096515,False
+onehot__sehir_grubu_travis (tx),213.7400356939937,False
+onehot__cins_grubu_staffordshire,209.6028568948737,False
+onehot__cins_grubu_miniature schnauzer,209.34614236932634,False
+onehot__cins_grubu_rottweiler,205.65417485169397,False
+onehot__ana_renk_alfabetik_chocolate,204.71112088665146,False
+onehot__cins_grubu_other other,197.6464239082375,False
+onehot__intake_type_Abandoned,195.01998423645625,False
+onehot__cins_grubu_pug,192.97238058710107,False
+onehot__cins_grubu_yorkshire terrier,187.98171690547892,False
+onehot__cins_grubu_border collie,186.55587527616396,False
+onehot__cins_grubu_beagle,185.54987580428985,False
+onehot__sehir_grubu_outside jurisdiction,182.5656134536817,False
+onehot__cins_grubu_maltese,161.00255229136647,False
+onehot__cins_grubu_other dog,158.0884864009895,False
+onehot__ana_renk_alfabetik_yellow,157.6000371884431,False
+onehot__cins_grubu_boston terrier,154.6961827674616,False
+onehot__cins_grubu_chicken,154.2958487997898,False
+onehot__ana_renk_alfabetik_fawn,152.21558486569594,False
+onehot__cins_grubu_lhasa apso,151.86556650412103,False
+onehot__ana_renk_alfabetik_orange,149.09333274091153,False
+onehot__cins_grubu_alaskan husky,142.92824910765165,False
+onehot__cins_grubu_pomeranian,139.8944379986488,False
+onehot__sehir_grubu_del valle (tx),136.95338427378795,False
+onehot__ana_renk_alfabetik_blue merle,131.02313057273415,False
+onehot__cins_grubu_catahoula,129.72297959257355,False
+onehot__cins_grubu_american bulldog,128.29650802417052,False
+onehot__cins_grubu_cocker spaniel,126.29226114351279,False
+onehot__cins_grubu_rabbit sh,116.92608526473796,False
+onehot__cins_grubu_rat,115.41700913603091,False
+onehot__cins_grubu_siamese,114.22241083833755,False
+onehot__cins_grubu_american staffordshire terrier,111.48150436492472,False
+onehot__cins_grubu_black mouth cur,106.9827172104313,False
+onehot__cins_grubu_australian shepherd,105.81443871827528,False
+onehot__ana_renk_alfabetik_black tabby,105.31063686889271,False
+onehot__cins_grubu_domestic longhair,104.00390915623562,False
+onehot__cins_grubu_english bulldog,101.21012915155796,False
+onehot__cins_grubu_dachshund,96.82337349297069,False
+onehot__sehir_grubu_austin (tx),96.57653848627204,False
+onehot__ana_renk_alfabetik_black,96.43113818572202,False
+onehot__cins_grubu_basset hound,95.39164633797641,False
+onehot__cins_grubu_jack russell terrier,93.65563629585768,False
+onehot__sehir_grubu_manor (tx),92.44340615097175,False
+onehot__cins_grubu_west highland,89.57901235753137,False
+onehot__cins_grubu_pekingese,89.04053442307135,False
+onehot__cins_grubu_anatol shepherd,85.10757049304301,False
+onehot__ana_renk_alfabetik_blue,82.79236421295683,False
+onehot__cins_grubu_bichon frise,80.86224975892698,False
+onehot__cins_grubu_american pit bull terrier,80.05004408653568,False
+onehot__cins_grubu_rat terrier,78.86331335237203,False
+onehot__ana_renk_alfabetik_silver,77.70243150160904,False
+onehot__cins_grubu_pointer,77.0051634015695,False
+onehot__sehir_grubu_pflugerville (tx),74.81865009525193,False
+onehot__intake_condition_Agonal,73.51618764319285,False
+onehot__cins_grubu_golden retriever,72.18970069522216,False
+onehot__ana_renk_alfabetik_lynx point,72.13696609871111,False
+onehot__intake_condition_Pregnant,69.84296645688102,False
+onehot__ana_renk_alfabetik_gold,69.27704140374833,False
+onehot__ana_renk_alfabetik_cream,68.56704955336484,False
+onehot__cins_grubu_blue lacy,68.25393085871642,False
+onehot__cins_grubu_french bulldog,67.97045602608972,False
+onehot__intake_condition_Feral,67.9656475007329,False
+onehot__cins_grubu_great dane,66.9402123244077,False
+onehot__cins_grubu_chow chow,66.90376763165384,False
+onehot__cins_grubu_hamster,64.06068628611506,False
+onehot__cins_grubu_australian kelpie,62.15161160618972,False
+onehot__cins_grubu_rhod ridgeback,62.09497553236898,False
+onehot__cins_grubu_cane corso,60.5418031308502,False
+onehot__cins_grubu_doberman pinsch,58.217247721376125,False
+onehot__cins_grubu_bull terrier,57.42868475657989,False
+onehot__cins_grubu_cairn terrier,57.092368389405344,False
+onehot__cins_grubu_toy poodle,56.290643159023155,False
+onehot__ana_renk_alfabetik_pink,55.59657955430279,False
+onehot__ana_renk_alfabetik_blue tick,54.24160214379877,False
+onehot__cins_grubu_great pyrenees,54.14025855834924,False
+onehot__ana_renk_alfabetik_buff,53.89522501536887,False
+onehot__cins_grubu_plott hound,53.56993832376719,False
+onehot__ana_renk_alfabetik_liver,51.69803021795092,False
+onehot__cins_grubu_akita,49.99796873975323,False
+onehot__ana_renk_alfabetik_black brindle,47.53274581951074,False
+onehot__cins_grubu_standard poodle,47.1925841419555,False
+onehot__cins_grubu_parson russell terrier,46.33348423417222,False
+onehot__ana_renk_alfabetik_seal point,46.08732969717475,False
+onehot__cins_grubu_vizsla,45.69928486073527,False
+onehot__cins_grubu_alaskan malamute,44.531197412224564,False
+onehot__cins_grubu_miniature pinscher,43.77352897345762,False
+onehot__cins_grubu_chihuahua longhair,43.51738784102837,False
+onehot__cins_grubu_american shorthair,41.32751965942505,False
+onehot__ana_renk_alfabetik_flame point,41.1142260017521,False
+onehot__ana_renk_alfabetik_brown merle,39.96551971859512,False
+onehot__intake_condition_Unknown,39.92478758620524,False
+onehot__cins_grubu_chinese sharpei,38.71215782125017,False
+onehot__cins_grubu_snowshoe,37.86350364825881,False
+onehot__cins_grubu_belgian malinois,37.53167878332068,False
+onehot__ana_renk_alfabetik_green,37.4857799706121,False
+onehot__cins_grubu_cardigan welsh corgi,37.08302520047681,False
+onehot__cins_grubu_bulldog,34.835368146131785,False
+onehot__ana_renk_alfabetik_black smoke,33.895230218283146,False
+onehot__cins_grubu_parakeet,33.81059799941844,False
+onehot__ana_renk_alfabetik_lilac point,31.664231970665398,False
+onehot__intake_condition_Med Urgent,31.298738198990513,False
+onehot__cins_grubu_mastiff,31.038356743537797,False
+onehot__cins_grubu_black,30.984318964806437,False
+onehot__cins_grubu_redbone hound,29.06525677034899,False
+onehot__ana_renk_alfabetik_blue tiger,28.810933827637406,False
+onehot__cins_grubu_border terrier,28.653975252532454,False
+onehot__ana_renk_alfabetik_silver tabby,27.26901048410344,False
+onehot__cins_grubu_cavalier span,26.48339169722233,False
+onehot__cins_grubu_german shorthair pointer,26.292766433026628,False
+onehot__ana_renk_alfabetik_sable,24.701528170312855,False
+onehot__cins_grubu_dutch shepherd,24.413942111067968,False
+onehot__cins_grubu_basenji,23.646092174702666,False
+onehot__cins_grubu_english coonhound,23.46462523449954,False
+onehot__cins_grubu_pembroke welsh corgi,23.348981915448192,False
+onehot__cins_grubu_shiba inu,22.86273853939985,False
+onehot__cins_grubu_bullmastiff,22.750882718705046,False
+onehot__intake_condition_Parvo,22.696259185743575,False
+onehot__sehir_grubu_leander (tx),22.662499994654006,False
+onehot__cins_grubu_weimaraner,22.560796549100385,False
+onehot__cins_grubu_havanese,21.867784223792057,False
+onehot__cins_grubu_queensland heeler,21.535474554743615,False
+onehot__ana_renk_alfabetik_calico point,21.369955347189226,False
+onehot__ana_renk_alfabetik_red tick,20.825644677821362,False
+onehot__cins_grubu_duck,20.475296161166543,False
+onehot__cins_grubu_dachshund longhair,20.10476481736828,False
+onehot__intake_condition_Other,19.665154256863516,False
+onehot__ana_renk_alfabetik_liver tick,19.63633454082412,False
+onehot__cins_grubu_collie smooth,19.350398145519662,False
+onehot__intake_condition_Medical,18.781346849329935,False
+onehot__cins_grubu_harrier,18.442031942845315,False
+onehot__sehir_grubu_lakeway (tx),18.418499063492057,False
+onehot__ana_renk_alfabetik_red merle,18.217707477740234,False
+onehot__sehir_grubu_round rock (tx),17.932706623554072,False
+onehot__intake_condition_Med Attn,17.62137131265891,False
+onehot__cins_grubu_brittany,16.871296396572905,False
+onehot__cins_grubu_american eskimo,16.65524334437029,False
+onehot__ana_renk_alfabetik_apricot,16.608859274233698,False
+onehot__cins_grubu_norfolk terrier,16.167429360153967,False
+onehot__cins_grubu_treeing walker coonhound,16.08904112269599,False
+onehot__cins_grubu_californian,16.076210279721625,False
+onehot__cins_grubu_collie rough,16.071929983013792,False
+onehot__cins_grubu_manx,15.137589651087843,False
+onehot__cins_grubu_dalmatian,15.122948745584875,False
+onehot__cins_grubu_manchester terrier,14.875889947903993,False
+onehot__sehir_grubu_lago vista (tx),14.834855909527331,False
+onehot__cins_grubu_pharaoh hound,14.388499832941921,False
+onehot__cins_grubu_bloodhound,14.380968909092005,False
+onehot__ana_renk_alfabetik_tortie point,14.373634572290698,False
+onehot__cins_grubu_standard schnauzer,14.174441244172694,False
+onehot__cins_grubu_shetland sheepdog,14.135911170793229,False
+onehot__cins_grubu_ferret,13.752551932164895,False
+onehot__sehir_grubu_mustang ridge (tx),13.566353226507765,False
+onehot__ana_renk_alfabetik_cream tiger,12.93436995153712,False
+onehot__cins_grubu_wire hair fox terrier,12.666778050759852,False
+onehot__sehir_grubu_bastrop (tx),12.028659674956415,False
+onehot__cins_grubu_maine coon,11.059221729942482,False
+onehot__cins_grubu_whippet,10.298235695826182,False
+onehot__intake_condition_Space,10.26897924366503,False
+onehot__ana_renk_alfabetik_blue point,10.034251980942564,False
+onehot__cins_grubu_carolina dog,9.979869471148328,False
+onehot__cins_grubu_soft coated wheaten terrier,9.978583728413206,False
+onehot__sehir_grubu_webberville (tx),9.746367761318234,False
+onehot__sehir_grubu_creedmoor (tx),9.712616771828257,False
+onehot__cins_grubu_dachshund wirehair,9.409937021174894,False
+onehot__sehir_grubu_cedar park (tx),9.223467196699358,False
+onehot__ana_renk_alfabetik_agouti,9.071687673617252,False
+onehot__sehir_grubu_other location,8.936349643386185,False
+onehot__cins_grubu_other cat,8.91533532246286,False
+onehot__cins_grubu_flat coat retriever,8.845233312471361,False
+onehot__cins_grubu_american foxhound,8.676022618531958,False
+onehot__ana_renk_alfabetik_yellow brindle,8.265813485102695,False
+onehot__cins_grubu_russian blue,8.224454697121576,False
+onehot__sehir_grubu_jonestown (tx),7.7191176283430565,False
+onehot__ana_renk_alfabetik_chocolate point,7.5368230361971085,False
+onehot__cins_grubu_greyhound,7.516442339513961,False
+onehot__cins_grubu_bruss griffon,7.163003946593581,False
+onehot__intake_condition_Behavior,7.147489293434637,False
+onehot__intake_condition_Neurologic,7.07331172880583,False
+onehot__cins_grubu_smooth fox terrier,6.213321544666231,False
+onehot__cins_grubu_papillon,5.764042265159812,False
+onehot__cins_grubu_pbgv,5.51683901244601,False
+onehot__sehir_grubu_bee cave (tx),5.498267995368596,False
+onehot__intake_condition_Panleuk,5.427254098360332,False
+onehot__ana_renk_alfabetik_brown tiger,5.068159307139131,False
+onehot__cins_grubu_norwich terrier,4.319913828553665,False
+onehot__ana_renk_alfabetik_silver lynx point,4.20218121274768,False
+onehot__sehir_grubu_williamson (tx),4.112264762270962,False
+onehot__ana_renk_alfabetik_orange tiger,4.10783856749593,False
+onehot__sehir_grubu_hays (tx),4.030553758495204,False
+onehot__ana_renk_alfabetik_blue cream,3.6349844960989643,False
+onehot__intake_condition_Congenital,2.5672448109162573,False
+onehot__ana_renk_alfabetik_ruddy,2.241237289094415,False
+onehot__ana_renk_alfabetik_black tiger,2.219508224035689,False
+onehot__ana_renk_alfabetik_blue smoke,1.9315942555701122,False
+onehot__cins_grubu_ragdoll,1.623451533561479,False
+onehot__ana_renk_alfabetik_gray tiger,1.05522047982685,False
+onehot__cins_grubu_other livestock,0.8308661935568078,False

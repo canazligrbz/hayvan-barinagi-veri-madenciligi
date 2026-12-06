@@ -1,0 +1,5 @@
+﻿secenek,macro_f1,bal_acc,fark_macro_f1,esik_std,sonuc,bilgi_artan_kat,sutun,max_iter,yakinsadi
+olduğu gibi,0.4571 ± 0.0028,0.4386 ± 0.0026,0.0,0.0028,(karşılaştırma tabanı),-,238,296,True
+capping (IQR),0.4557 ± 0.0027,0.4379 ± 0.0020,-0.0014,0.0028,fark yok,0/5,238,284,True
+capping (z=3),0.4567 ± 0.0028,0.4387 ± 0.0026,-0.0004,0.0028,fark yok,0/5,238,286,True
+log dönüşümü,0.4570 ± 0.0026,0.4379 ± 0.0019,-0.0001,0.0028,fark yok,3/5,238,290,True

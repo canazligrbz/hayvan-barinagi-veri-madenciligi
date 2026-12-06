@@ -1,0 +1,5 @@
+﻿secenek,macro_f1,bal_acc,fark_macro_f1,esik_std,sonuc,bilgi_artan_kat,sutun,max_iter,yakinsadi
+olduğu gibi,0.4571 ± 0.0028,0.4386 ± 0.0026,0.0,0.0028,(karşılaştırma tabanı),-,238,296,True
+zaman: sayısal + is_weekend,0.4575 ± 0.0029,0.4392 ± 0.0027,0.0004,0.0029,fark yok,5/5,242,280,True
+zaman: one-hot + is_weekend,0.4601 ± 0.0034,0.4410 ± 0.0028,0.003,0.0034,fark yok,5/5,282,289,True
+zaman: sin/cos + is_weekend,0.4593 ± 0.0049,0.4401 ± 0.0034,0.0021,0.0049,fark yok,4/5,245,300,True

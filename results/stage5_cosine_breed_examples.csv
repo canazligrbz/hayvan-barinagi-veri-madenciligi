@@ -1,0 +1,27 @@
+﻿liste,,cins_1,cins_2,kosinus,n1,n2,tur_1,tur_2,en_az_kayit
+ayni_kelimeler,140583,German Shepherd/Labrador Retriever,Labrador Retriever/German Shepherd,1.0,307,272,Dog,Dog,272
+ayni_kelimeler,132553,Chihuahua Shorthair/Dachshund,Dachshund/Chihuahua Shorthair,1.0,348,256,Dog,Dog,256
+ayni_kelimeler,124513,Labrador Retriever/Pit Bull,Pit Bull/Labrador Retriever,1.0,403,248,Dog,Dog,248
+ayni_kelimeler,257433,Labrador Retriever/Australian Cattle Dog,Australian Cattle Dog/Labrador Retriever,0.9999999999999999,134,119,Dog,Dog,119
+ayni_kelimeler,241629,Labrador Retriever/Border Collie,Border Collie/Labrador Retriever,1.0,140,109,Dog,Dog,109
+ayni_kelimeler,338587,Pit Bull/Boxer,Boxer/Pit Bull,1.0,100,91,Dog,Dog,91
+ayni_kelimeler,320356,Siberian Husky/German Shepherd,German Shepherd/Siberian Husky,1.0,107,88,Dog,Dog,88
+ayni_kelimeler,249568,Labrador Retriever/Great Pyrenees,Great Pyrenees/Labrador Retriever,1.0,139,84,Dog,Dog,84
+sik_cinsler,19083,Domestic Medium Hair Mix,Domestic Medium Hair,0.8660254037844388,2673,1693,Cat,Cat,1693
+sik_cinsler,0,Domestic Shorthair Mix,Domestic Shorthair,0.816496580927726,26755,19026,Cat,Cat,19026
+sik_cinsler,5460,Pit Bull Mix,Pit Bull,0.816496580927726,8000,2730,Dog,Dog,2730
+sik_cinsler,8190,Labrador Retriever Mix,Labrador Retriever,0.816496580927726,7085,1646,Dog,Dog,1646
+sik_cinsler,10916,Chihuahua Shorthair Mix,Chihuahua Shorthair,0.816496580927726,5492,1622,Dog,Dog,1622
+sik_cinsler,13642,German Shepherd Mix,German Shepherd,0.816496580927726,3201,1431,Dog,Dog,1431
+sik_cinsler,54392,Siberian Husky Mix,Siberian Husky,0.816496580927726,783,675,Dog,Dog,675
+sik_cinsler,40842,Domestic Longhair Mix,Domestic Longhair,0.816496580927726,1331,629,Cat,Cat,629
+sik_cinsler,21809,Bat,Bat Mix,0.7071067811865475,1871,1387,Other,Other,1387
+sik_cinsler,3,Domestic Shorthair Mix,Chihuahua Shorthair Mix,0.6666666666666669,26755,5492,Cat,Dog,5492
+farkli_tur,3,Domestic Shorthair Mix,Chihuahua Shorthair Mix,0.6666666666666669,26755,5492,Cat,Dog,5492
+farkli_tur,40852,Domestic Longhair Mix,Chihuahua Longhair Mix,0.6666666666666669,1331,458,Cat,Dog,458
+farkli_tur,10979,Chihuahua Shorthair Mix,American Shorthair Mix,0.6666666666666669,5492,174,Dog,Cat,174
+farkli_tur,97651,American Bulldog Mix,American Shorthair Mix,0.6666666666666669,472,174,Dog,Cat,174
+farkli_tur,40933,Domestic Longhair Mix,Dachshund Longhair Mix,0.6666666666666669,1331,107,Cat,Dog,107
+farkli_tur,151301,American Staffordshire Terrier Mix,American Shorthair Mix,0.5773502691896258,258,174,Dog,Cat,174
+farkli_tur,137926,American Pit Bull Terrier Mix,American Shorthair Mix,0.5163977794943223,318,174,Dog,Cat,174
+farkli_tur,2738,Domestic Shorthair,Chihuahua Shorthair,0.4999999999999999,19026,1622,Cat,Dog,1622

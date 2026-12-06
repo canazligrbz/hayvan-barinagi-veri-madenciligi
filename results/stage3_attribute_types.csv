@@ -1,0 +1,41 @@
+﻿sutun,oznitelik_turu,rol
+visit_id,nominal (kimlik),teknik
+intake_row_id,nominal (kimlik),teknik
+outcome_row_id,nominal (kimlik),yasak
+eslesme_yontemi,binary,yasak
+sira_belirsiz,binary (asimetrik),yasak
+belirsizlik_nedeni,nominal,yasak
+animal_id,nominal (kimlik),yalnızca gruplama
+name,nominal,giriş (olası sızıntı)
+intake_datetime,interval,giriş
+intake_monthyear,interval (ay düzeyi; fazlalık),giriş
+found_location,nominal (serbest metin),giriş
+intake_type,nominal,giriş
+intake_condition,nominal,giriş
+animal_type,nominal,giriş
+sex_upon_intake,nominal (cinsiyet + kısırlık bileşik),giriş
+age_upon_intake,metin; sayıya çevrilince ratio,giriş
+breed,nominal (yüksek kardinalite),giriş
+color,nominal (yüksek kardinalite),giriş
+giris_birebir_tekrar,binary (asimetrik),teknik
+giris_saati_00,binary (asimetrik),teknik
+outcome_date_of_birth,interval,yasak
+outcome_name,nominal,yasak
+outcome_datetime,interval,yasak
+outcome_monthyear,interval,yasak
+outcome_type,nominal,yasak (hedefin ham hali)
+outcome_subtype,nominal,yasak
+outcome_animal_type,nominal,yasak
+outcome_sex,nominal,yasak
+outcome_age,metin,yasak
+outcome_breed,nominal,yasak
+outcome_color,nominal,yasak
+cikis_birebir_tekrar,binary (asimetrik),yasak
+cikis_saat_yok,binary (asimetrik),yasak
+target,nominal (5 sınıf),HEDEF
+age_days,ratio (sürekli kabul edilir; kaba ölçülmüş),giriş anında bilinir
+intake_hour,"interval, döngüsel (23 ile 0 komşu)",giriş anında bilinir
+intake_month,"interval, döngüsel (12 ile 1 komşu)",giriş anında bilinir
+intake_weekday,"ordinal, döngüsel (0=Pazartesi)",giriş anında bilinir
+visit_number,"ratio, kesikli",giriş anında bilinir (yalnızca ÖNCEKİ girişler)
+total_visits,"ratio, kesikli","GELECEĞİ içerir: yalnızca betimleme, modele GİREMEZ"

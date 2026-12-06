@@ -1,0 +1,17 @@
+﻿veri_seti_ozelligi,on_isleme_oncesi,on_isleme_sonrasi,yontem_aciklama
+Eğitim kaydı sayısı,138005,138006,Deney I boş cinsiyetli 1 satırı atar; Deney II 'unknown' olarak kullanır
+Girdi özelliği sayısı,6,17,"Özellik üretimi (yaş, zaman sin/cos, ziyaret no, renk sayısı, is_mix, şehir); animal_type ve is_weekend fazlalık olarak çıkarıldı"
+Model sütunu (kodlama sonrası),3390,266,Metin standartlaştırma + kavram hiyerarşisi + nadir kategori birleştirme
+Girdi kaynak sütunlarında boş hücre,1,0,Boş cinsiyet → 'unknown' kategorisi
+Gizli eksik: 'Unknown' cinsiyet,10716,10717,BİLEREK doldurulmadı (mod ile doldurma CV'de daha kötüydü); boş 1 kayıt bu gruba eklendi
+Gizli eksik adayı: '0 years',969,0,'1 yaşından küçük' temsil değeri (eğitim medyanı)
+Gizli eksik: 'Unknown' giriş durumu,38,38,Değiştirilmedi (ayrı kategori)
+Geçersiz yaş (negatif; köpek/kedi >25 yıl),6,0,Mantık kontrolü → eksik → medyan ile doldurma
+Birebir fazla kopya – ham giriş / çıkış,36 / 26,birleşik ziyaret tablosunda 0,Bire-bir giriş–çıkış eşleştirmesi (Aşama 1)
+Yaşta IQR aykırısı (kayıt),17879,17877,Silinmedi/sınırlanmadı (CV'de fark yok); ayrıklaştırma ile uç yaşlar son aralıklarda toplandı
+Benzersiz yaş değeri,54,10,Güne çevirme + decision tree ayrıklaştırma
+Benzersiz cins,2730,135,Metin standartlaştırma → ana cins → nadirler 'other <tür>'
+Benzersiz renk,624,60,Metin standartlaştırma → ana renk (alfabetik ilk parça)
+Benzersiz adres (Deney I'de kullanılmadı),59369,20,Şehir/ilçe düzeyine hiyerarşi
+Girdi tablosu bellek (MB),64.92,63.33,Metin → kategori grupları ve sayılar (9 kaynak sütun ↔ işlenmiş tablo)
+Kodlanmış sparse matris (MB),10.0,26.89,Sütun sayısı azaldı; sürekli sayısallar satır başına daha çok değer ekliyor

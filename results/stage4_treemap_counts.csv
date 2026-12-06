@@ -1,0 +1,103 @@
+﻿animal_type,intake_type,target,ziyaret
+Bird,Euthanasia Request,Euthanasia/Died,2
+Bird,Owner Surrender,Adoption,51
+Bird,Owner Surrender,Euthanasia/Died,1
+Bird,Owner Surrender,Transfer,27
+Bird,Public Assist,Adoption,79
+Bird,Public Assist,Euthanasia/Died,9
+Bird,Public Assist,Other,15
+Bird,Public Assist,Return to Owner,17
+Bird,Public Assist,Transfer,46
+Bird,Stray,Adoption,117
+Bird,Stray,Euthanasia/Died,63
+Bird,Stray,Other,7
+Bird,Stray,Return to Owner,27
+Bird,Stray,Transfer,104
+Bird,Wildlife,Adoption,5
+Bird,Wildlife,Euthanasia/Died,66
+Bird,Wildlife,Other,11
+Bird,Wildlife,Return to Owner,2
+Bird,Wildlife,Transfer,31
+Cat,Abandoned,Adoption,372
+Cat,Abandoned,Euthanasia/Died,7
+Cat,Abandoned,Other,1
+Cat,Abandoned,Return to Owner,33
+Cat,Abandoned,Transfer,186
+Cat,Euthanasia Request,Adoption,8
+Cat,Euthanasia Request,Euthanasia/Died,28
+Cat,Euthanasia Request,Return to Owner,1
+Cat,Euthanasia Request,Transfer,5
+Cat,Owner Surrender,Adoption,7655
+Cat,Owner Surrender,Euthanasia/Died,261
+Cat,Owner Surrender,Other,11
+Cat,Owner Surrender,Return to Owner,418
+Cat,Owner Surrender,Transfer,2311
+Cat,Public Assist,Adoption,399
+Cat,Public Assist,Euthanasia/Died,33
+Cat,Public Assist,Other,2
+Cat,Public Assist,Return to Owner,473
+Cat,Public Assist,Transfer,261
+Cat,Stray,Adoption,19866
+Cat,Stray,Euthanasia/Died,2475
+Cat,Stray,Other,162
+Cat,Stray,Return to Owner,1576
+Cat,Stray,Transfer,18365
+Dog,Abandoned,Adoption,578
+Dog,Abandoned,Euthanasia/Died,10
+Dog,Abandoned,Other,2
+Dog,Abandoned,Return to Owner,107
+Dog,Abandoned,Transfer,168
+Dog,Euthanasia Request,Adoption,4
+Dog,Euthanasia Request,Euthanasia/Died,124
+Dog,Euthanasia Request,Return to Owner,4
+Dog,Euthanasia Request,Transfer,20
+Dog,Owner Surrender,Adoption,10700
+Dog,Owner Surrender,Euthanasia/Died,626
+Dog,Owner Surrender,Other,13
+Dog,Owner Surrender,Return to Owner,900
+Dog,Owner Surrender,Transfer,4439
+Dog,Public Assist,Adoption,1046
+Dog,Public Assist,Euthanasia/Died,241
+Dog,Public Assist,Other,23
+Dog,Public Assist,Return to Owner,4675
+Dog,Public Assist,Transfer,701
+Dog,Stray,Adoption,25441
+Dog,Stray,Euthanasia/Died,1078
+Dog,Stray,Other,72
+Dog,Stray,Return to Owner,13172
+Dog,Stray,Transfer,11109
+Dog,Wildlife,Return to Owner,1
+Livestock,Abandoned,Return to Owner,1
+Livestock,Owner Surrender,Transfer,1
+Livestock,Public Assist,Transfer,1
+Livestock,Stray,Adoption,15
+Livestock,Stray,Euthanasia/Died,1
+Livestock,Stray,Return to Owner,4
+Livestock,Stray,Transfer,4
+Livestock,Wildlife,Euthanasia/Died,1
+Other,Abandoned,Adoption,16
+Other,Abandoned,Other,1
+Other,Abandoned,Return to Owner,3
+Other,Abandoned,Transfer,17
+Other,Euthanasia Request,Euthanasia/Died,14
+Other,Euthanasia Request,Other,2
+Other,Owner Surrender,Adoption,405
+Other,Owner Surrender,Euthanasia/Died,18
+Other,Owner Surrender,Other,2
+Other,Owner Surrender,Return to Owner,5
+Other,Owner Surrender,Transfer,361
+Other,Public Assist,Adoption,32
+Other,Public Assist,Euthanasia/Died,158
+Other,Public Assist,Other,33
+Other,Public Assist,Return to Owner,11
+Other,Public Assist,Transfer,41
+Other,Stray,Adoption,358
+Other,Stray,Euthanasia/Died,133
+Other,Stray,Other,18
+Other,Stray,Return to Owner,41
+Other,Stray,Transfer,432
+Other,Wildlife,Adoption,2
+Other,Wildlife,Euthanasia/Died,4555
+Other,Wildlife,Other,419
+Other,Wildlife,Return to Owner,1
+Other,Wildlife,Transfer,57

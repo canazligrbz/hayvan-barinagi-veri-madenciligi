@@ -1,0 +1,5 @@
+﻿adim,benzersiz_cins,benzersiz_renk
+0 ham,2730,624
+1 küçük harf + boşluk temizliği,2730,624
+2 'mix' ifadesini ayırma (is_mix),2444,624
+3 '/' parçalarını alfabetik sıralama,1895,446

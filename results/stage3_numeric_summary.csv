@@ -1,0 +1,6 @@
+﻿ozellik,n,mean,weighted_mean,trimmed_mean_10%,median,mode,variance,std,mean_abs_dev,min,Q1,Q2_medyan,Q3,max,IQR,skewness,five_number_summary (min | Q1 | medyan | Q3 | max),weighted_mean_agirligi
+age_days,138006.0,706.083,676.5805,470.2207,365.0,365.0,1034813.2607,1017.2577,683.6197,-1460.0,60.0,365.0,730.0,10950.0,670.0,2.4366,-1460 | 60 | 365 | 730 | 10950,1 / hayvanın eğitimdeki toplam ziyaret sayısı (her hayvan eşit ağırlıkta)
+intake_hour,138006.0,13.4258,13.4158,13.4047,13.0,11.0,9.5763,3.0946,2.4502,0.0,11.0,13.0,16.0,23.0,5.0,-0.0666,0 | 11 | 13 | 16 | 23,1 / hayvanın eğitimdeki toplam ziyaret sayısı (her hayvan eşit ağırlıkta)
+intake_month,138006.0,6.5675,6.5712,6.5848,7.0,5.0,10.8754,3.2978,2.8317,1.0,4.0,7.0,9.0,12.0,5.0,-0.0231,1 | 4 | 7 | 9 | 12,1 / hayvanın eğitimdeki toplam ziyaret sayısı (her hayvan eşit ağırlıkta)
+intake_weekday,138006.0,2.7845,2.7798,2.7306,3.0,0.0,3.7747,1.9429,1.679,0.0,1.0,3.0,4.0,6.0,3.0,0.1115,0 | 1 | 3 | 4 | 6,1 / hayvanın eğitimdeki toplam ziyaret sayısı (her hayvan eşit ağırlıkta)
+visit_number,138006.0,1.1367,1.056,1.0008,1.0,1.0,0.2389,0.4887,0.2459,1.0,1.0,1.0,1.0,14.0,0.0,5.8401,1 | 1 | 1 | 1 | 14,1 / hayvanın eğitimdeki toplam ziyaret sayısı (her hayvan eşit ağırlıkta)

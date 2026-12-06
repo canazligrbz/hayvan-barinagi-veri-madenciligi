@@ -1,0 +1,3 @@
+﻿secenek,macro_f1,bal_acc,fark_macro_f1,esik_std,sonuc,bilgi_artan_kat,sutun,max_iter,yakinsadi
+"referans (Deney I girdileri, tümü)",0.4562 ± 0.0018,0.4358 ± 0.0016,0.0,0.0018,(karşılaştırma tabanı),-,3090,345,True
+standart cins + renk + is_mix,0.4562 ± 0.0044,0.4356 ± 0.0031,-0.0,0.0044,fark yok,2/5,2181,373,True

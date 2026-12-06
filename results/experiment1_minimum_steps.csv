@@ -1,0 +1,7 @@
+﻿no,duzenleme,etki
+1,Hedefi boş ziyaretler çıkarıldı,43 satır
+2,Seçilen 6 girdiden birinde boş değer olan satırlar çıkarıldı,1 satır
+3,Yalnızca 6 kategorik giriş sütunu kullanıldı; diğerleri dışarıda bırakıldı,"intake_type, intake_condition, animal_type, sex_upon_intake, breed, color"
+4,"Kategorik sütunlara one-hot encoding (sparse, gruplama yok)",3390 sütun
+5,handle_unknown='ignore': eğitimde olmayan test kategorisi hata vermesin,390 test satırı
+6,max_iter yükseltildi (yakınsama için),"max_iter=5000, kullanılan=340"

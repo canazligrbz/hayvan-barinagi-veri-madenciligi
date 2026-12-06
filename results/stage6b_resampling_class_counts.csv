@@ -1,0 +1,31 @@
+﻿yontem,kat,veri,Adoption,Transfer,Return to Owner,Euthanasia/Died,Other
+dengeleme yok,1,eğitim (modelin gördüğü),53720,30949,17178,7923,635
+dengeleme yok,1,doğrulama,13429,7738,4294,1981,159
+dengeleme yok,2,eğitim (modelin gördüğü),53718,30950,17178,7923,635
+dengeleme yok,2,doğrulama,13431,7737,4294,1981,159
+dengeleme yok,3,eğitim (modelin gördüğü),53719,30950,17177,7923,636
+dengeleme yok,3,doğrulama,13430,7737,4295,1981,158
+dengeleme yok,4,eğitim (modelin gördüğü),53719,30950,17177,7924,635
+dengeleme yok,4,doğrulama,13430,7737,4295,1980,159
+dengeleme yok,5,eğitim (modelin gördüğü),53720,30949,17178,7923,635
+dengeleme yok,5,doğrulama,13429,7738,4294,1981,159
+random oversampling,1,eğitim (modelin gördüğü),53720,53720,53720,53720,53720
+random oversampling,1,doğrulama,13429,7738,4294,1981,159
+random oversampling,2,eğitim (modelin gördüğü),53718,53718,53718,53718,53718
+random oversampling,2,doğrulama,13431,7737,4294,1981,159
+random oversampling,3,eğitim (modelin gördüğü),53719,53719,53719,53719,53719
+random oversampling,3,doğrulama,13430,7737,4295,1981,158
+random oversampling,4,eğitim (modelin gördüğü),53719,53719,53719,53719,53719
+random oversampling,4,doğrulama,13430,7737,4295,1980,159
+random oversampling,5,eğitim (modelin gördüğü),53720,53720,53720,53720,53720
+random oversampling,5,doğrulama,13429,7738,4294,1981,159
+random undersampling,1,eğitim (modelin gördüğü),635,635,635,635,635
+random undersampling,1,doğrulama,13429,7738,4294,1981,159
+random undersampling,2,eğitim (modelin gördüğü),635,635,635,635,635
+random undersampling,2,doğrulama,13431,7737,4294,1981,159
+random undersampling,3,eğitim (modelin gördüğü),636,636,636,636,636
+random undersampling,3,doğrulama,13430,7737,4295,1981,158
+random undersampling,4,eğitim (modelin gördüğü),635,635,635,635,635
+random undersampling,4,doğrulama,13430,7737,4295,1980,159
+random undersampling,5,eğitim (modelin gördüğü),635,635,635,635,635
+random undersampling,5,doğrulama,13429,7738,4294,1981,159

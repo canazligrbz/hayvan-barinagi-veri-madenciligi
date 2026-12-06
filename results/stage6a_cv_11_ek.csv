@@ -1,0 +1,4 @@
+﻿secenek,macro_f1,bal_acc,fark_macro_f1,esik_std,sonuc,bilgi_artan_kat,sutun,max_iter,yakinsadi
+zaman: sin/cos + is_weekend,0.4593 ± 0.0049,0.4401 ± 0.0034,0.0,0.0049,(karşılaştırma tabanı),-,245,300,True
++ visit_number,0.4599 ± 0.0048,0.4406 ± 0.0035,0.0006,0.0049,fark yok,5/5,246,294,True
++ visit_number + renk_sayisi,0.4605 ± 0.0047,0.4411 ± 0.0033,0.0012,0.0049,fark yok,5/5,247,308,True

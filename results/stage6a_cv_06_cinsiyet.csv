@@ -1,0 +1,4 @@
+﻿secenek,macro_f1,bal_acc,fark_macro_f1,esik_std,sonuc,bilgi_artan_kat,sutun,max_iter,yakinsadi
++ şehir grubu,0.4554 ± 0.0025,0.4354 ± 0.0020,0.0,0.0025,(karşılaştırma tabanı),-,236,268,True
+"ayrılmış, unknown ayrı kategori",0.4552 ± 0.0025,0.4352 ± 0.0021,-0.0002,0.0025,fark yok,1/5,237,300,True
+"ayrılmış, unknown mod ile dolduruldu",0.4393 ± 0.0024,0.4222 ± 0.0016,-0.0162,0.0025,daha kötü,0/5,235,262,True

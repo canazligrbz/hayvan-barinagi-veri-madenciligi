@@ -1,0 +1,25 @@
+﻿tablo,sutun,eksik_sayisi,eksik_orani_%
+Intakes,Animal ID,0,0.0
+Intakes,Name,49991,28.762
+Intakes,DateTime,0,0.0
+Intakes,MonthYear,0,0.0
+Intakes,Found Location,0,0.0
+Intakes,Intake Type,0,0.0
+Intakes,Intake Condition,0,0.0
+Intakes,Animal Type,0,0.0
+Intakes,Sex upon Intake,1,0.001
+Intakes,Age upon Intake,0,0.0
+Intakes,Breed,0,0.0
+Intakes,Color,0,0.0
+Outcomes,Animal ID,0,0.0
+Outcomes,Date of Birth,0,0.0
+Outcomes,Name,49784,28.649
+Outcomes,DateTime,0,0.0
+Outcomes,MonthYear,0,0.0
+Outcomes,Outcome Type,46,0.026
+Outcomes,Outcome Subtype,94115,54.159
+Outcomes,Animal Type,0,0.0
+Outcomes,Sex upon Outcome,1,0.001
+Outcomes,Age upon Outcome,9,0.005
+Outcomes,Breed,0,0.0
+Outcomes,Color,0,0.0

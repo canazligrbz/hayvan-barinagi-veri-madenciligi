@@ -1,0 +1,34 @@
+{
+  "kategorik": [
+    "intake_type",
+    "intake_condition",
+    "cins_grubu",
+    "ana_renk_alfabetik",
+    "sehir_grubu",
+    "cinsiyet",
+    "kisirlik"
+  ],
+  "sayisal": [
+    "age_days",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "weekday_sin",
+    "weekday_cos",
+    "visit_number",
+    "renk_sayisi"
+  ],
+  "ikili": [
+    "is_mix"
+  ],
+  "hazirlik": {
+    "ana_cins": "ana_cins_alfabetik",
+    "cinsiyet_bilinmeyen": "kategori",
+    "sifir_yas": "bir_yas_alti",
+    "doldurma": "medyan",
+    "yas_aykiri": "birak"
+  },
+  "egitimden_belirsizleri_cikar": false,
+  "gecici_olcekleme": "z-score (6B'de yeniden sınanacak)"
+}

@@ -1,0 +1,11 @@
+gower==0.1.2
+jupyter==1.1.1
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+seaborn==0.13.2
+wordcloud==1.9.6
+imbalanced-learn==0.14.2
+PyWavelets==1.8.0

@@ -1,0 +1,28 @@
+﻿animal_type,intake_type,ziyaret,sahiplendirme,sahiplendirme_%
+Bird,Euthanasia Request,2,0,0.0
+Bird,Owner Surrender,79,51,64.6
+Bird,Public Assist,166,79,47.6
+Bird,Stray,318,117,36.8
+Bird,Wildlife,115,5,4.3
+Cat,Abandoned,599,372,62.1
+Cat,Euthanasia Request,42,8,19.0
+Cat,Owner Surrender,10656,7655,71.8
+Cat,Public Assist,1168,399,34.2
+Cat,Stray,42444,19866,46.8
+Dog,Abandoned,865,578,66.8
+Dog,Euthanasia Request,152,4,2.6
+Dog,Owner Surrender,16678,10700,64.2
+Dog,Public Assist,6686,1046,15.6
+Dog,Stray,50872,25441,50.0
+Dog,Wildlife,1,0,0.0
+Livestock,Abandoned,1,0,0.0
+Livestock,Owner Surrender,1,0,0.0
+Livestock,Public Assist,1,0,0.0
+Livestock,Stray,24,15,62.5
+Livestock,Wildlife,1,0,0.0
+Other,Abandoned,37,16,43.2
+Other,Euthanasia Request,16,0,0.0
+Other,Owner Surrender,791,405,51.2
+Other,Public Assist,275,32,11.6
+Other,Stray,982,358,36.5
+Other,Wildlife,5034,2,0.0

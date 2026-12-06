@@ -1,0 +1,57 @@
+{
+  "final": "6B yapılandırması (tam küme)",
+  "final_cv_macro_f1": 0.4800898719602024,
+  "ozellik_secimi_finale_girdi": false,
+  "boyut_indirgeme_finale_girdi": false,
+  "ek_deney_satirlari": [
+    "0 Orijinal (Deney I)",
+    "1 + Temizleme",
+    "2 + Özellik üretimi / hiyerarşi",
+    "3 + Normalizasyon (z-score)",
+    "4 + Ayrıklaştırma (decision tree)",
+    "5 + Özellik seçimi (backward (12 grup))",
+    "6 + Boyut indirgeme (SVD n=100)"
+  ],
+  "alternatifler": [
+    "(a) Final + random oversampling",
+    "(b) Final + class_weight='balanced'",
+    "(c) Final + has_name (olası sızıntı)"
+  ],
+  "kilitlenme_zamani": "2026-11-28 13:06:12",
+  "config_6B": {
+    "kategorik": [
+      "intake_type",
+      "intake_condition",
+      "cins_grubu",
+      "ana_renk_alfabetik",
+      "sehir_grubu",
+      "cinsiyet",
+      "kisirlik"
+    ],
+    "sayisal": [
+      "age_days",
+      "hour_sin",
+      "hour_cos",
+      "month_sin",
+      "month_cos",
+      "weekday_sin",
+      "weekday_cos",
+      "visit_number",
+      "renk_sayisi"
+    ],
+    "ikili": [
+      "is_mix"
+    ],
+    "hazirlik": {
+      "ana_cins": "ana_cins_alfabetik",
+      "cinsiyet_bilinmeyen": "kategori",
+      "sifir_yas": "bir_yas_alti",
+      "doldurma": "medyan",
+      "yas_aykiri": "birak"
+    },
+    "egitimden_belirsizleri_cikar": false,
+    "normalizasyon": "z-score",
+    "yas_ayristirma": "karar_agaci",
+    "dengeleme": null
+  }
+}

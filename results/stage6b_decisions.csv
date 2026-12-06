@@ -1,0 +1,4 @@
+﻿adim,secilen,neden,macro_f1,bal_acc
+normalizasyon,z-score,4 yöntem Macro F1'de ayırt edilemiyor; aralarında en az ortalama iterasyon,0.4604572312237648,0.4408430663481536
+yaş ayrıklaştırma,decision tree,sürekli yaştan std'den fazla iyi,0.4800898719602024,0.4573627757375921
+dengeleme,dengeleme yok,Macro F1'de dengelemesizden std'den fazla iyi yöntem yok → dengeleme yok,0.4800898719602024,0.4573627757375921

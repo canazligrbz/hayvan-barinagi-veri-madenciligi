@@ -1,0 +1,33 @@
+# ortam
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+~$*
+
+# veri (depoya yüklenmez)
+data/
+
+# satır düzeyinde veri içeren sonuç dosyaları
+results/experiment1_predictions.csv
+results/experiment2_predictions.csv
+results/stage1_unmatched_*.csv
+results/stage1_intake_midnight.csv
+results/stage5_sample_data_matrix.csv
+results/stage5_worked_example.txt
+results/final_veri_problemi_ornekleri.txt
+
+# iç çalışma notları ve ilk sunum
+DEVAM_NOTU.md
+PROJE_NOTLARI.md
+SUNUM_PROVASI.md
+TESLIM_KONTROL_LISTESI.md
+*.pptx
+*.pdf
+
+# yardımcı/geçici betikler
+araclar/build_sunum.py
+araclar/build_sunum2.py
+araclar/smoke09.py
+araclar/dump_nb.py
+araclar/on_kontrol.py
+araclar/slayt_goruntule.ps1

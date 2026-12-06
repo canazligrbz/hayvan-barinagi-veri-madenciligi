@@ -1,0 +1,4 @@
+﻿secenek,macro_f1,bal_acc,fark_macro_f1,esik_std,sonuc,bilgi_artan_kat,sutun,max_iter,yakinsadi
++ visit_number + renk_sayisi,0.4605 ± 0.0047,0.4411 ± 0.0033,0.0,0.0047,(karşılaştırma tabanı),-,247,308,True
+animal_type çıkarıldı,0.4606 ± 0.0045,0.4412 ± 0.0031,0.0001,0.0047,fark yok,4/5,242,307,True
+is_weekend çıkarıldı,0.4605 ± 0.0047,0.4410 ± 0.0032,0.0001,0.0047,fark yok,2/5,246,281,True

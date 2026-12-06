@@ -1,0 +1,19 @@
+﻿bulgu,kanit,veri_problemi,asama6_adimi
+Yaş metin olarak tutuluyor,54 farklı metin; 4 farklı birim,Uygun olmayan veri tipi / farklı birimler,Güne çevirme (birim dönüştürme)
+Geçersiz yaşlar,"negatif: 6, sıfır: 969, çevrilemeyen: 0",Hatalı / belirsiz veri girişi,Negatifleri eksik say; sıfırın anlamını değerlendir; doldurma yöntemlerini karşılaştır
+Yaşta yığılma,%55.0 tam yıl olarak yazılmış; tam 1 veya 2 yıl %32.5,Gürültülü / kaba ölçülmüş veri,Binning (equal-width / equal-frequency) ve düzleştirmeyi karşılaştır
+Yaş sağa çarpık,"mean 706 gün, median 365 gün, skew 2.44",Çarpık dağılım ve uç değerler,IQR/z-score ile incele; dönüşüm ve ölçeklemeyi karşılaştır
+Yaşta IQR aykırıları,17879 kayıt (%12.96),Aykırı değer (yaşlı hayvanlar gerçek olabilir),Silmeden önce geçerliliğini değerlendir
+Sayısal ölçekler farklı,age_days: -1460–10950; intake_hour: 0–23; intake_month: 1–12; intake_weekday: 0–6; visit_number: 1–14,Farklı ölçekler,"Min-max, z-score, decimal scaling karşılaştırması"
+Saat/ay/gün döngüsel,uç değerler gerçekte komşu,Gösterim sorunu: sayısal uzaklık yanıltıcı,Kategorik gruplama veya sin/cos dönüşümünü değerlendir
+Sayısallar arası korelasyon,en büyük |Pearson| = 0.125,Güçlü doğrusal fazlalık bulgusu yok (ilişkiler zayıf),PCA'yı ek deney olarak ölç; kazanç beklentisini sınırlı tut
+Cins yüksek kardinalite,2730 değer; top20 %66.3; tek kez 1062,Yüksek boyut / seyrek kategoriler,"Concept hierarchy, nadir kategori gruplama, özellik seçimi"
+Renk yüksek kardinalite,624 değer; top20 %68.3; tek kez 155,Yüksek boyut / seyrek kategoriler,"Ana renk, renk sayısı, concept hierarchy"
+Adres serbest metin,59369 değer; tek kez 42865,Yüksek kardinalite (yazım tutarsızlığı ayrıca incelenmeli),Yazım standardizasyonu ve şehir düzeyine gruplama
+Bilinmeyen cinsiyet,%7.76 'Unknown',Gizli eksik değer,Eksik gösterge / mod / tahmin tabanlı doldurmayı karşılaştır; 'Unknown' bilgi taşıyor olabilir
+Bileşik cinsiyet sütunu,cinsiyet ve kısırlık durumu tek metinde,Birden fazla bilgi tek özellikte,İki ayrı özelliğe böl (feature construction)
+animal_type ile breed ilişkisi,düzeltilmiş V = 0.990; birden fazla türle görülen cins: 4,Fazlalık oluşturan özellik adayı,Redundancy analizi ve özellik seçimi
+Hedefle ilişki sıralaması,breed: 0.39; intake_type: 0.38; animal_type: 0.33; sex_upon_intake: 0.31; color: 0.24; intake_condition: 0.20; intake_hour: 0.10; visit_number: 0.09; intake_month: 0.06; intake_weekday: 0.02 (found_location ayrı satırda),Zayıf ilişkili özellikler olabilir (ilişkisiz demek değil),"Chi-square tabanlı seçim, forward/backward selection"
+found_location ham V değeri yanıltıcı,ham düzeltilmiş V 0.46 -> nadirler gruplanınca 0.07,Büyük ölçüde seyreklikten kaynaklanan yüksek ilişki,Ham haliyle kullanma; üst düzeye gruplamayı değerlendir
+visit_number IQR aykırıları yapay,IQR = 0; işaretlenen 13884 kayıt,Yöntemin yığılmış veride yanıltıcı işaretlemesi (tekrar ziyaretler),Aykırı olarak temizleme
+Sınıf dengesizliği (train),Adoption 67149 / Other 794 = 84.6 kat,Imbalanced data,class_weight='balanced' ek deneyi; ana metrik Macro F1 ve Balanced Accuracy
